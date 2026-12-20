@@ -28,6 +28,10 @@ bash tools/publish_github_pages.sh OWNER/REPO
 
 The Pages site and deck are publicly reachable on ordinary GitHub Pages hosting. To move existing practice progress from localhost, export it there and restore it once at the new address.
 
+The **Verify published site** job checks the deployed files against the release. It then uses mobile Chromium emulation to reopen the site offline, check the phrase count, complete a review, and verify the saved progress. A phone check can confirm that Android Chrome also offers installation and launches the installed app in airplane mode.
+
+To check the public files from a network-connected terminal without installing a browser test runtime, run `python3 tools/verify_pages.py https://OWNER.github.io/REPO/`.
+
 ## Edit the deck
 
 All three UTF-8 CSVs live in `public/data/`. Keep existing IDs stable, and prefix IDs for new rows with the item type.

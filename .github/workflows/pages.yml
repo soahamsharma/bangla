@@ -6,6 +6,7 @@ on:
     paths:
       - 'public/**'
       - 'tools/version_release.py'
+      - 'tools/verify_pages.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -25,6 +26,8 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.publish.outputs.page_url }}
+    outputs:
+      site_url: ${{ steps.publish.outputs.page_url }}
     steps:
       - name: Check out the repository
         uses: actions/checkout@v7
@@ -41,3 +44,28 @@ jobs:
       - name: Publish the site
         id: publish
         uses: actions/deploy-pages@v5
+
+  verify:
+    name: Verify published site
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Prepare the expected release
+        run: python3 tools/version_release.py
+      - name: Install the browser test runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/bangla-verify"
+          "$RUNNER_TEMP/bangla-verify/bin/python" -m pip install 'playwright==1.59.0'
+          "$RUNNER_TEMP/bangla-verify/bin/python" -m playwright install --with-deps chromium
+      - name: Check live files and offline review
+        env:
+          BANGLA_PAGES_URL: ${{ needs.deploy.outputs.site_url }}
+        run: >-
+          "$RUNNER_TEMP/bangla-verify/bin/python" tools/verify_pages.py
+          "$BANGLA_PAGES_URL" --browser --wait 90
