@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f3">
+  <meta name="description" content="A small, offline Bangla reading and translation practice app.">
+  <title>Bangla Practice</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#practice"><span class="brand-icon" lang="bn" aria-hidden="true">অ</span><span>Bangla<span class="brand-secondary"> Practice</span></span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#practice" data-page="practice" aria-current="page">Practice</a>
+        <a href="#deck" data-page="deck">Deck</a>
+        <a href="#progress" data-page="progress">Progress</a>
+      </nav>
+      <span id="offline-status" class="offline-status"><span class="status-dot"></span><span id="offline-label" role="status">Preparing offline use</span></span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" aria-busy="true">
+    <section class="panel loading"><h1>Bangla Practice</h1><p role="status">Loading the deck…</p></section>
+  </main>
+  <noscript><p class="panel">Enable JavaScript to run Bangla Practice in your browser.</p></noscript>
+</body>
+</html>
