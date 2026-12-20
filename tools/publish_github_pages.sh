@@ -85,5 +85,9 @@ if [[ ! $run_id =~ ^[0-9]+$ ]]; then
   printf 'GitHub did not return a deployment run ID. Check https://github.com/%s/actions\n' "$repo" >&2
   exit 1
 fi
-gh run watch "$run_id" --repo "$repo" --exit-status
+if ! gh run watch "$run_id" --repo "$repo" --exit-status; then
+  printf 'GitHub Actions run: https://github.com/%s/actions/runs/%s\n' "$repo" "$run_id" >&2
+  gh run view "$run_id" --repo "$repo" --log-failed >&2 || true
+  exit 1
+fi
 api "$pages" --jq .html_url

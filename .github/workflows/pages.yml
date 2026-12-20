@@ -48,24 +48,28 @@ jobs:
   verify:
     name: Verify published site
     needs: deploy
-    runs-on: ubuntu-latest
+    # Playwright 1.59 supports Ubuntu 24.04; ubuntu-latest can move ahead of it.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
       contents: read
+    env:
+      BANGLA_PAGES_URL: ${{ needs.deploy.outputs.site_url }}
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Prepare the expected release
         run: python3 tools/version_release.py
-      - name: Install the browser test runtime
+      - name: Check live files
+        run: python3 tools/verify_pages.py "$BANGLA_PAGES_URL" --wait 90
+      - name: Install Playwright
         run: |
           python3 -m venv "$RUNNER_TEMP/bangla-verify"
           "$RUNNER_TEMP/bangla-verify/bin/python" -m pip install 'playwright==1.59.0'
-          "$RUNNER_TEMP/bangla-verify/bin/python" -m playwright install --with-deps chromium
-      - name: Check live files and offline review
-        env:
-          BANGLA_PAGES_URL: ${{ needs.deploy.outputs.site_url }}
+      - name: Install Chromium and its system dependencies
+        run: '"$RUNNER_TEMP/bangla-verify/bin/python" -m playwright install --with-deps chromium'
+      - name: Check offline review
         run: >-
           "$RUNNER_TEMP/bangla-verify/bin/python" tools/verify_pages.py
-          "$BANGLA_PAGES_URL" --browser --wait 90
+          "$BANGLA_PAGES_URL" --browser
