@@ -44,9 +44,9 @@ fi
 mkdir -p "$checkout/.github/workflows" "$checkout/public" "$checkout/tools"
 cp -R "$project/public/." "$checkout/public/"
 cp "$project/.github/workflows/pages.yml" "$checkout/.github/workflows/"
-cp "$project/README.md" "$checkout/"
-cp "$project"/tools/*.py "$project/tools/publish_github_pages.sh" "$checkout/tools/"
-git -C "$checkout" add -- public .github/workflows/pages.yml README.md tools
+cp "$project/README.md" "$project/DEVELOPMENT.md" "$checkout/"
+cp "$project"/tools/*.py "$project/tools/word_readings.csv" "$project/tools/publish_github_pages.sh" "$checkout/tools/"
+git -C "$checkout" add -- public .github/workflows/pages.yml README.md DEVELOPMENT.md tools
 
 pushed_site=false
 if ! git -C "$checkout" diff --cached --quiet -- public .github/workflows/pages.yml tools/version_release.py tools/verify_pages.py; then

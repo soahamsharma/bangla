@@ -2,6 +2,8 @@
 
 A static web app for practicing Kolkata Bangla on Android Chrome. A session presents the Bangla item, checks a Latin-script reading, then tests the meaning or written form. Due dates and review history are stored in IndexedDB on the phone.
 
+See the [developer handoff](DEVELOPMENT.md) for the runtime architecture, deck invariants, and release checks.
+
 ## Preview on a computer
 
 Run this command from the project directory.
@@ -48,13 +50,20 @@ All three UTF-8 CSVs live in `public/data/`. Keep existing IDs stable, and prefi
 
 `roman` is the displayed reading. Put alternate Latin spellings in `aliases`, separated by `|`. Phrases also support noted word-level variants in the form `bhalo=valo|achhi=achi`. The same delimiter works for `accepted`, `distractors`, and `cloze_answers`. Use `___` for the blank in `cloze`. Script prompts are written in `prompt`; `answer` is the correct feature and `distractors` contains the other choices. Conjuncts use their example words as context.
 
-Edit `tools/make_script.py` and run it to regenerate the script CSV. The consonant table covers the regular modern Bangla vowel matrix for study. Rare combinations may lack everyday example words. The conjunct list is a teaching selection. The vocabulary deck uses a frequency-informed teaching order and adds practical topic vocabulary. It has yet to receive independent language review.
+Every card shows its broad Kolkata-oriented IPA in the reading feedback. Script cards use the isolated teaching sound, the spoken name of a mark, or the conjunct's pronunciation in its example. Edit `tools/make_script.py` and run it to regenerate the script CSV. The consonant table covers the regular modern Bangla vowel matrix for study. Rare combinations may lack everyday example words. The conjunct list is a teaching selection.
 
-After editing the CSVs, regenerate their lesson order. The sorter measures how often script letters, signs, and forms appear in the word and phrase prompts. It places each word and phrase immediately after the last script card it needs, and starts with the simplest items when several unlock together. Complexity is the number of distinct written base letters. The sorter preserves card IDs so existing review progress still applies.
+Edit `tools/word_readings.csv` to set the IPA for a written vocabulary form wherever it appears. The readings are broad transcriptions, with one model per form and one space per word boundary in a phrase. The initial vocabulary transcriptions were drafted with eSpeak NG and adjusted against the deck and Bengali pronunciation references. The deck is pending independent language review.
+
+`tools/build_readings.py` generates `ipa` and `ipa_aliases` for the deck. For example, `/a/` permits `a` and `aa`. A `spellings` entry such as `æ=ai` on কেমন licenses `ai` for that sound in that word. The generator skips spellings that would introduce a match shared by different IPA readings in the deck. The app uses authored `aliases` and `word_aliases` alongside the generated spellings. It checks spellings at their word positions, so variants can combine within a phrase.
+
+After editing the deck, rebuild the readings, then regenerate the lesson order. The sorter measures how often script letters, signs, and forms appear in the word and phrase prompts. It places each word and phrase immediately after the last script card it needs, and starts with the simplest items when several unlock together. Complexity is the number of distinct written base letters. The sorter preserves card IDs so existing review progress still applies.
 
 ```sh
+python3 tools/build_readings.py
 python3 tools/sort_deck.py
 ```
+
+`python3 tools/build_readings.py --check` verifies the generated columns. Add `--collisions` to see the excluded spellings and their competing IPA readings.
 
 After editing any file served by the service worker, update the cache revision.
 
@@ -77,5 +86,6 @@ The report counts base letters in the Bangla prompts across script cards, words,
 ## References
 
 - [W3C Bengali Layout Requirements](https://www.w3.org/International/ilreq/bengali/) and [Unicode Bangla script reference](https://unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/) for script structure.
+- The pronunciation references describe the Kolkata sound inventory and give IPA examples for selected words. [Sameer ud Dowla Khan's phonology study](https://linguistics.ucla.edu/general/matheses/Khan_UCLA_MA_2006.pdf#page=42), [Wiktionary Bengali pronunciation guide](https://en.wiktionary.org/wiki/Appendix:Bengali_pronunciation).
 - [Hermit Dave's Bangla FrequencyWords list](https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/bn/bn_50k.txt), based on [OpenSubtitles](https://www.opensubtitles.org/), was consulted while selecting frequent everyday forms. The deck uses original glosses and groups vocabulary for practice.
 - The bundled Noto Serif Bengali font is distributed under the SIL Open Font License. See the [font license](public/assets/noto-license.txt).

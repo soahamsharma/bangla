@@ -232,7 +232,10 @@ function renderMeaning(item, read) {
       <div class="actions"><button type="button" id="check-order" class="primary" disabled>Check answer</button></div>`;
   }
   main.innerHTML = reviewFrame(item, 2, `
-    <div class="reading-result ${read ? "correct" : ""}">${read ? "Reading accepted" : "Model reading"} <strong>${h(item.roman)}</strong></div>
+    <div class="reading-result ${read ? "correct" : ""}">
+      ${read ? "Reading accepted" : "Model reading"} <strong>${h(item.roman)}</strong>
+      <span class="reading-ipa">IPA <span lang="bn-fonipa">/${h(item.ipa)}/</span></span>
+    </div>
     <h1 id="step-title" tabindex="-1">${h(exercise.prompt)}</h1>
     ${task}
     <div class="actions"><button type="button" id="reveal-answer" class="text-button">Show answer</button></div>

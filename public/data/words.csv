@@ -1,330 +1,330 @@
-id,bn,roman,aliases,answer,topic,distractors,order,prerequisites,complexity
-word-986-9b0,আর,ar,aar,and or more,Connectors,but|because|from,6,script-vowel-aa|script-r-bare,2
-word-98f-9b0,এর,er,,of this,Connectors,,7,script-vowel-e|script-r-bare,2
-word-98f-9b0-9be,এরা,era,,these people,People,,8,script-sign-aa|script-vowel-e|script-r-bare,2
-word-9a8-9be,না,na,,no,Conversation,,10,script-sign-aa|script-n-bare,1
-word-9b0-9be-9a8-9cd-9a8-9be,রান্না,ranna,,cooking,Food,,11,script-sign-aa|script-r-bare|script-n-bare,2
-word-9a8-9c7-987,নেই,nei,,is absent,Actions,,13,script-sign-e|script-n-bare|script-vowel-i,2
-word-995-9bf,কি,ki,,yes-or-no question marker,Questions,,16,script-sign-i|script-k-bare,1
-word-995-9c7,কে,ke,,who?,Questions,,17,script-sign-e|script-k-bare,1
-word-98f-995,এক,ek,,one,Numbers,,18,script-vowel-e|script-k-bare,2
-word-995-9b0-9be,করা,kora,,to do,Actions,,19,script-sign-aa|script-r-bare|script-k-bare,2
-word-995-9b0-9c7,করে,kore,,does,Actions,,20,script-sign-e|script-r-bare|script-k-bare,2
-word-995-9be-9a8,কান,kan,kaan,ear,Body,,21,script-sign-aa|script-n-bare|script-k-bare,2
-word-995-9c7-9a8,কেন,keno,kano,why?,Questions,,22,script-sign-e|script-n-bare|script-k-bare,2
-word-995-9c7-9a8-9be,কেনা,kena,,to buy,Actions,,23,script-sign-aa|script-sign-e|script-n-bare|script-k-bare,2
-word-9a8-9be-995,নাক,nak,naak,nose,Body,,24,script-sign-aa|script-n-bare|script-k-bare,2
-word-9ac-9be-981,বাঁ,ba,bã|baan,left,Places,,26,script-sign-aa|script-b-bare,1
-word-9ac-9be-9ac-9be,বাবা,baba,,father,People,,27,script-sign-aa|script-b-bare,1
-word-98f-9ac-982,এবং,ebong,ebôŋ,and (written),Connectors,,28,script-vowel-e|script-b-bare,2
-word-9ac-987,বই,boi,,book,Things,,29,script-vowel-i|script-b-bare,2
-word-9b0-9ac-9bf-9ac-9be-9b0,রবিবার,robibar,rabibar,Sunday,Time,,30,script-sign-aa|script-r-bare|script-sign-i|script-b-bare,2
-word-986-9ac-9be-9b0,আবার,abar,aabar,again,Time,,31,script-vowel-aa|script-sign-aa|script-r-bare|script-b-bare,3
-word-995-9b0-9ac,করব,korbo,korbô,I will do,Actions,,32,script-r-bare|script-k-bare|script-b-bare,3
-word-9ac-9be-987-9b0-9c7,বাইরে,baire,,outside,Places,,33,script-sign-aa|script-sign-e|script-r-bare|script-vowel-i|script-b-bare,3
-word-9ae-9be,মা,ma,maa,mother,People,,36,script-sign-aa|script-m-bare,1
-word-986-9ae,আম,am,aam,mango,Food,,37,script-vowel-aa|script-m-bare,2
-word-986-9ae-9bf,আমি,ami,,I,People,,38,script-vowel-aa|script-sign-i|script-m-bare,2
-word-995-9ae,কম,kom,,less,Connectors,,39,script-k-bare|script-m-bare,2
-word-9a8-9be-9ae,নাম,nam,naam,name,Conversation,,40,script-sign-aa|script-n-bare|script-m-bare,2
-word-986-9ae-9b0-9be,আমরা,amra,,we,People,,41,script-vowel-aa|script-sign-aa|script-r-bare|script-m-bare,3
-word-986-9ae-9be-995-9c7,আমাকে,amake,,me (object),People,,42,script-vowel-aa|script-sign-aa|script-sign-e|script-k-bare|script-m-bare,3
-word-986-9ae-9be-9b0,আমার,amar,,my,People,,43,script-vowel-aa|script-sign-aa|script-r-bare|script-m-bare,3
-word-98f-9ae-9a8,এমন,emon,,such,Connectors,,44,script-vowel-e|script-n-bare|script-m-bare,3
-word-995-9c7-9ae-9a8,কেমন,kemon,,how? (asking about condition),Questions,,45,script-sign-e|script-n-bare|script-k-bare|script-m-bare,3
-word-9b2-9be-9b2,লাল,lal,,red,Colours,,47,script-sign-aa|script-l-bare,1
-word-995-9b2-9be,কলা,kola,,banana,Food,,48,script-sign-aa|script-k-bare|script-l-bare,2
-word-995-9be-9b2,কাল,kal,kaal,yesterday or tomorrow,Time,,49,script-sign-aa|script-k-bare|script-l-bare,2
-word-9ac-9b2-9be,বলা,bola,,to say,Actions,,50,script-sign-aa|script-b-bare|script-l-bare,2
-word-9ac-9be-982-9b2-9be,বাংলা,bangla,,Bangla,Conversation,,51,script-sign-aa|script-b-bare|script-l-bare,2
-word-995-9b2-9ae,কলম,kolom,kalam,pen,Things,,52,script-k-bare|script-m-bare|script-l-bare,3
-word-9ac-9bf-995-9c7-9b2,বিকেল,bikel,,late afternoon,Time,,53,script-sign-e|script-sign-i|script-k-bare|script-b-bare|script-l-bare,3
-word-9b2-9ae-9cd-9ac-9be,লম্বা,lomba,lamba,tall or long,Descriptions,,54,script-sign-aa|script-b-bare|script-m-bare|script-l-bare,3
-word-995-9c7-989,কেউ,keu,,someone,People,,56,script-sign-e|script-k-bare|script-vowel-u,2
-word-9a8-9c1-9a8,নুন,nun,noon,salt (everyday word),Food,sugar|rice|oil,58,script-n-bare|script-sign-u,1
-word-986-9b2-9c1,আলু,alu,aloo,potato,Food,,59,script-vowel-aa|script-l-bare|script-sign-u,2
-word-995-9c1-995-9c1-9b0,কুকুর,kukur,,dog,Nature,,60,script-r-bare|script-k-bare|script-sign-u,2
-word-98f-9a4,এত,eto,,so much,Connectors,,62,script-vowel-e|script-t-bare,2
-word-995-9a4,কত,koto,,how much or how many?,Questions,,63,script-k-bare|script-t-bare,2
-word-9a4-9be-987,তাই,tai,,so or therefore,Connectors,,64,script-sign-aa|script-vowel-i|script-t-bare,2
-word-9a4-9be-9b0,তার,tar,taar,his or her,People,,65,script-sign-aa|script-r-bare|script-t-bare,2
-word-9a4-9be-9b0-9be,তারা,tara,,they,People,,66,script-sign-aa|script-r-bare|script-t-bare,2
-word-9a4-9bf-9a8,তিন,tin,teen,three,Numbers,,67,script-n-bare|script-sign-i|script-t-bare,2
-word-9a4-9bf-9a8-9bf,তিনি,tini,,he or she (polite),People,,68,script-n-bare|script-sign-i|script-t-bare,2
-word-9a4-9c1-9ae-9bf,তুমি,tumi,,you (familiar),People,,69,script-sign-i|script-m-bare|script-sign-u|script-t-bare,2
-word-9a4-9c7-9b2,তেল,tel,,oil,Food,,70,script-sign-e|script-l-bare|script-t-bare,2
-word-9a8-9a4-9c1-9a8,নতুন,notun,natun,new,Descriptions,,71,script-n-bare|script-sign-u|script-t-bare,2
-word-9b0-9be-9a4,রাত,rat,raat,night,Time,,72,script-sign-aa|script-r-bare|script-t-bare,2
-word-995-9b2-995-9be-9a4-9be,কলকাতা,kolkata,,Kolkata,Travel,,73,script-sign-aa|script-k-bare|script-l-bare|script-t-bare,3
-word-995-9bf-9a8-9cd-9a4-9c1,কিন্তু,kintu,,but,Connectors,,74,script-n-bare|script-sign-i|script-k-bare|script-sign-u|script-t-bare,3
-word-9a6-9be-9a6-9be,দাদা,dada,,older brother,People,,76,script-sign-aa|script-d-bare,1
-word-9a6-9bf-9a6-9bf,দিদি,didi,,older sister,People,,77,script-sign-i|script-d-bare,1
-word-9a6-9be-981-9a4,দাঁত,dant,dat|daat,tooth,Body,,78,script-sign-aa|script-t-bare|script-d-bare,2
-word-9a6-9be-9ae,দাম,dam,daam,price,Things,,79,script-sign-aa|script-m-bare|script-d-bare,2
-word-9a6-9be-9ae-9bf,দামি,dami,daami,expensive,Descriptions,,80,script-sign-aa|script-sign-i|script-m-bare|script-d-bare,2
-word-9a6-9bf-9a8,দিন,din,,day,Time,,81,script-n-bare|script-sign-i|script-d-bare,2
-word-9a6-9c1-987,দুই,dui,,two,Numbers,,82,script-vowel-i|script-sign-u|script-d-bare,2
-word-9a4-9be-9a6-9c7-9b0,তাদের,tader,,their,People,,83,script-sign-aa|script-sign-e|script-r-bare|script-t-bare|script-d-bare,3
-word-9a6-9b0-995-9be-9b0,দরকার,dorkar,darkar,needed,Actions,,84,script-sign-aa|script-r-bare|script-k-bare|script-d-bare,3
-word-986-9ae-9be-9a6-9c7-9b0,আমাদের,amader,,our,People,,85,script-vowel-aa|script-sign-aa|script-sign-e|script-r-bare|script-m-bare|script-d-bare,4
-word-9b8-9c7,সে,she,se,he or she,People,,87,script-sign-e|script-s-bare,1
-word-986-9b8-9be,আসা,asha,asa,to come,Actions,,88,script-vowel-aa|script-sign-aa|script-s-bare,2
-word-9ac-9b8-9be,বসা,bosha,bosa,to sit,Actions,,89,script-sign-aa|script-b-bare|script-s-bare,2
-word-9ac-9be-9b8,বাস,bash,bas|bus,bus,Travel,,90,script-sign-aa|script-b-bare|script-s-bare,2
-word-9ae-9be-982-9b8,মাংস,mangsho,mangso,meat,Food,,91,script-sign-aa|script-m-bare|script-s-bare,2
-word-9ae-9be-9b8,মাস,mash,mas,month,Time,,92,script-sign-aa|script-m-bare|script-s-bare,2
-word-9b8-9ac,সব,shob,sob,all,Connectors,,93,script-b-bare|script-s-bare,2
-word-9b8-9b8-9cd-9a4-9be,সস্তা,shosta,sosta,cheap,Descriptions,,94,script-sign-aa|script-t-bare|script-s-bare,2
-word-9b8-9be-9a4,সাত,shat,sat,seven,Numbers,,95,script-sign-aa|script-t-bare|script-s-bare,2
-word-9b8-9be-9a6-9be,সাদা,shada,sada,white,Colours,,96,script-sign-aa|script-d-bare|script-s-bare,2
-word-986-9b8-9b2-9c7,আসলে,ashole,asole,actually,Connectors,,97,script-vowel-aa|script-sign-e|script-l-bare|script-s-bare,3
-word-9b0-9be-9b8-9cd-9a4-9be,রাস্তা,rasta,,road,Places,,98,script-sign-aa|script-r-bare|script-t-bare|script-s-bare,3
-word-9b8-995-9be-9b2,সকাল,shokal,sokal,morning,Time,,99,script-sign-aa|script-k-bare|script-l-bare|script-s-bare,3
-word-9b8-9ac-9be-987,সবাই,shobai,sobai,everyone,People,,100,script-sign-aa|script-vowel-i|script-b-bare|script-s-bare,3
-word-9b8-9be-9ae-9a8-9c7,সামনে,shamne,samne,in front,Places,,101,script-sign-aa|script-sign-e|script-n-bare|script-m-bare|script-s-bare,3
-word-9b8-9cd-995-9c1-9b2,স্কুল,skul,school,school,Places,,102,script-k-bare|script-l-bare|script-sign-u|script-s-bare,3
-word-9b8-9be-987-995-9c7-9b2,সাইকেল,saikel,cycle,bicycle,Travel,,103,script-sign-aa|script-sign-e|script-vowel-i|script-k-bare|script-l-bare|script-s-bare,4
-word-9b8-9c1-9a8-9cd-9a6-9b0,সুন্দর,shundor,sundor|sundar,beautiful,Descriptions,,104,script-r-bare|script-n-bare|script-sign-u|script-d-bare|script-s-bare,4
-word-9a8-9ae-9b8-9cd-995-9be-9b0,নমস্কার,nomoshkar,nomoskar|namaskar,hello (greeting),Conversation,,105,script-sign-aa|script-r-bare|script-n-bare|script-k-bare|script-m-bare|script-s-bare,5
-word-986-99f,আট,at,aat,eight,Numbers,,108,script-vowel-aa|script-tt-bare,2
-word-98f-99f-9be,এটা,eta,,this one,Conversation,,109,script-sign-aa|script-vowel-e|script-tt-bare,2
-word-99f-995,টক,tok,,sour,Descriptions,,110,script-k-bare|script-tt-bare,2
-word-99f-9be-995-9be,টাকা,taka,,money,Things,,111,script-sign-aa|script-k-bare|script-tt-bare,2
-word-99f-9bf-995-9bf-99f,টিকিট,tikit,ticket,ticket,Travel,,112,script-sign-i|script-k-bare|script-tt-bare,2
-word-9b0-9c1-99f-9bf,রুটি,ruti,roti,flatbread,Food,,113,script-r-bare|script-sign-i|script-sign-u|script-tt-bare,2
-word-98f-995-99f-9be,একটা,ekta,,one (informal classifier),Numbers,,114,script-sign-aa|script-vowel-e|script-k-bare|script-tt-bare,3
-word-98f-995-99f-9c1,একটু,ektu,,a little,Connectors,,115,script-vowel-e|script-k-bare|script-sign-u|script-tt-bare,3
-word-99f-9c7-9ac-9bf-9b2,টেবিল,tebil,table,table,Things,,116,script-sign-e|script-sign-i|script-b-bare|script-l-bare|script-tt-bare,3
-word-99f-9cd-9b0-9c7-9a8,ট্রেন,tren,train,train,Travel,,117,script-sign-e|script-r-bare|script-n-bare|script-tt-bare,3
-word-9ae-9bf-9a8-9bf-99f,মিনিট,minit,minute,minute,Time,,118,script-n-bare|script-sign-i|script-m-bare|script-tt-bare,3
-word-9aa-9be,পা,pa,paa,foot or leg,Body,,121,script-sign-aa|script-p-bare,1
-word-9aa-9b0-9c7,পরে,pore,,later,Time,,122,script-sign-e|script-r-bare|script-p-bare,2
-word-9aa-9be-9a8-9bf,পানি,pani,paani,water (alternate regional word),Food,tea|milk|oil,123,script-sign-aa|script-n-bare|script-sign-i|script-p-bare,2
-word-9aa-9be-9b0-9be,পারা,para,,to be able to,Actions,,124,script-sign-aa|script-r-bare|script-p-bare,2
-word-9aa-9be-9b0-9bf,পারি,pari,,I can,Actions,,125,script-sign-aa|script-r-bare|script-sign-i|script-p-bare,2
-word-986-9aa-9a8-9bf,আপনি,apni,,you (polite),People,,126,script-vowel-aa|script-n-bare|script-sign-i|script-p-bare,3
-word-986-9aa-9c7-9b2,আপেল,apel,apple,apple,Food,,127,script-vowel-aa|script-sign-e|script-l-bare|script-p-bare,3
-word-989-9aa-9b0-9c7,উপরে,upore,opor-e,above,Places,,128,script-sign-e|script-r-bare|script-vowel-u|script-p-bare,3
-word-9a4-9be-9b0-9aa-9b0,তারপর,tarpor,,after that,Time,,129,script-sign-aa|script-r-bare|script-t-bare|script-p-bare,3
-word-9a6-9c1-9aa-9c1-9b0,দুপুর,dupur,,midday,Time,,130,script-r-bare|script-sign-u|script-d-bare|script-p-bare,3
-word-9aa-9b0-9bf-9ac-9be-9b0,পরিবার,poribar,paribar,family,People,,131,script-sign-aa|script-r-bare|script-sign-i|script-b-bare|script-p-bare,3
-word-986-9aa-9a8-9be-995-9c7,আপনাকে,apnake,,you (polite object),People,,132,script-vowel-aa|script-sign-aa|script-sign-e|script-n-bare|script-k-bare|script-p-bare,4
-word-986-9aa-9a8-9be-9b0,আপনার,apnar,,your (polite),People,,133,script-vowel-aa|script-sign-aa|script-r-bare|script-n-bare|script-p-bare,4
-word-9aa-9cd-9b0-9a4-9bf-9a6-9bf-9a8,প্রতিদিন,protidin,pratidin,every day,Time,,134,script-r-bare|script-n-bare|script-sign-i|script-t-bare|script-d-bare|script-p-bare,5
-word-993-981-995-9c7,ওঁকে,o(n)ke,onke|õke,him or her (polite object),People,,138,script-sign-e|script-k-bare|script-vowel-o,2
-word-993-99f-9be,ওটা,ota,,that one,Conversation,,139,script-sign-aa|script-tt-bare|script-vowel-o,2
-word-993-9b0-9be,ওরা,ora,,those people,People,,140,script-sign-aa|script-r-bare|script-vowel-o,2
-word-9a6-9be-993,দাও,dao,,give (familiar),Actions,,141,script-sign-aa|script-d-bare|script-vowel-o,2
-word-9a8-9be-993,নাও,nao,,take (familiar),Actions,,142,script-sign-aa|script-n-bare|script-vowel-o,2
-word-9a4-9cb,তো,to,,adds emphasis or invites agreement,Connectors,,144,script-t-bare|script-sign-o,1
-word-986-9b2-9cb,আলো,alo,aalo,light,Things,,145,script-vowel-aa|script-l-bare|script-sign-o,2
-word-98f-9b8-9cb,এসো,esho,eso,come (familiar),Actions,,146,script-vowel-e|script-s-bare|script-sign-o,2
-word-995-9b0-9cb,করো,koro,,do it (familiar),Actions,,147,script-r-bare|script-k-bare|script-sign-o,2
-word-995-9be-9b2-9cb,কালো,kalo,,black,Colours,,148,script-sign-aa|script-k-bare|script-l-bare|script-sign-o,2
-word-995-9cb-9a8,কোন,kon,,which?,Questions,,149,script-n-bare|script-k-bare|script-sign-o,2
-word-995-9cb-9a8-9cb,কোনো,kono,,any (indefinite),Connectors,,150,script-n-bare|script-k-bare|script-sign-o,2
-word-9a8-9cb-9a8-9a4-9be,নোনতা,nonta,nonota,salty,Descriptions,,151,script-sign-aa|script-n-bare|script-t-bare|script-sign-o,2
-word-9ac-9b2-9cb,বলো,bolo,,say it (familiar),Actions,,152,script-b-bare|script-l-bare|script-sign-o,2
-word-9ac-9cb-9a8,বোন,bon,,sister,People,,153,script-n-bare|script-b-bare|script-sign-o,2
-word-9b0-9cb-9a6,রোদ,rod,,sunshine,Nature,,154,script-r-bare|script-d-bare|script-sign-o,2
-word-9b2-9cb-995,লোক,lok,,person or people,People,language|family|country,155,script-k-bare|script-l-bare|script-sign-o,2
-word-9a4-9cb-9ae-9be-995-9c7,তোমাকে,tomake,,you (familiar object),People,,156,script-sign-aa|script-sign-e|script-k-bare|script-m-bare|script-t-bare|script-sign-o,3
-word-9a4-9cb-9ae-9be-9b0,তোমার,tomar,,your (familiar),People,,157,script-sign-aa|script-r-bare|script-m-bare|script-t-bare|script-sign-o,3
-word-9a6-9cb-995-9be-9a8,দোকান,dokan,,shop,Places,,158,script-sign-aa|script-n-bare|script-k-bare|script-d-bare|script-sign-o,3
-word-9aa-9c1-9b0-9cb-9a8-9cb,পুরোনো,purono,,old,Descriptions,,159,script-r-bare|script-n-bare|script-sign-u|script-p-bare|script-sign-o,3
-word-9b8-9cb-9ae-9ac-9be-9b0,সোমবার,shombar,sombar,Monday,Time,,160,script-sign-aa|script-r-bare|script-b-bare|script-m-bare|script-s-bare|script-sign-o,4
-word-986-99b-9c7,আছে,achhe,ache,is there or exists,Actions,,162,script-vowel-aa|script-sign-e|script-chh-bare,2
-word-995-9be-99b-9c7,কাছে,kachhe,kache,near,Places,,163,script-sign-aa|script-sign-e|script-k-bare|script-chh-bare,2
-word-995-9bf-99b-9c1,কিছু,kichhu,kichu,some or something,Connectors,,164,script-sign-i|script-k-bare|script-sign-u|script-chh-bare,2
-word-99b-9ac-9bf,ছবি,chhobi,chobi,picture,Things,,165,script-sign-i|script-b-bare|script-chh-bare,2
-word-99b-9be-9a4-9be,ছাতা,chhata,chata,umbrella,Things,,166,script-sign-aa|script-t-bare|script-chh-bare,2
-word-99b-9bf-9b2,ছিল,chhilo,chilo,was,Actions,,167,script-sign-i|script-l-bare|script-chh-bare,2
-word-99b-9c7-9b2-9c7,ছেলে,chhele,chele,boy or son,People,,168,script-sign-e|script-l-bare|script-chh-bare,2
-word-99b-9cb-99f,ছোট,chhoto,choto,small,Descriptions,,169,script-tt-bare|script-sign-o|script-chh-bare,2
-word-9ae-9be-99b,মাছ,machh,mach,fish,Food,,170,script-sign-aa|script-m-bare|script-chh-bare,2
-word-995-9b0-99b-9bf,করছি,korchhi,korchi,I am doing,Actions,,171,script-r-bare|script-sign-i|script-k-bare|script-chh-bare,3
-word-9aa-9bf-99b-9a8-9c7,পিছনে,pichhone,pichone,behind,Places,,172,script-sign-e|script-n-bare|script-sign-i|script-p-bare|script-chh-bare,3
-word-9ac-99b-9b0,বছর,bochhor,bochor|bachor,year,Time,,173,script-r-bare|script-b-bare|script-chh-bare,3
-word-9aa-99b-9a8-9cd-9a6,পছন্দ,pochhondo,pochondo|pachondo,liking or preference,Actions,,174,script-n-bare|script-d-bare|script-p-bare|script-chh-bare,4
-word-996-9be-9a4-9be,খাতা,khata,,notebook,Things,,177,script-sign-aa|script-t-bare|script-kh-bare,2
-word-996-9c1-9ac,খুব,khub,,very,Connectors,,178,script-b-bare|script-sign-u|script-kh-bare,2
-word-996-9cb-9b2-9be,খোলা,khola,,to open,Actions,,179,script-sign-aa|script-l-bare|script-sign-o|script-kh-bare,2
-word-9a6-9c7-996-9be,দেখা,dekha,,to see,Actions,,180,script-sign-aa|script-sign-e|script-d-bare|script-kh-bare,2
-word-9a6-9c7-996-9cb,দেখো,dekho,,look (familiar),Actions,,181,script-sign-e|script-d-bare|script-sign-o|script-kh-bare,2
-word-9aa-9be-996-9bf,পাখি,pakhi,,bird,Nature,,182,script-sign-aa|script-sign-i|script-p-bare|script-kh-bare,2
-word-9ae-9c1-996,মুখ,mukh,,face or mouth,Body,,183,script-m-bare|script-sign-u|script-kh-bare,2
-word-9b2-9c7-996-9be,লেখা,lekha,,to write,Actions,,184,script-sign-aa|script-sign-e|script-l-bare|script-kh-bare,2
-word-98f-996-9a8,এখন,ekhon,,now,Time,,185,script-vowel-e|script-n-bare|script-kh-bare,3
-word-98f-996-9be-9a8-9c7,এখানে,ekhane,,here,Places,,186,script-sign-aa|script-vowel-e|script-sign-e|script-n-bare|script-kh-bare,3
-word-993-996-9be-9a8-9c7,ওখানে,okhane,,over there,Places,,187,script-sign-aa|script-sign-e|script-n-bare|script-vowel-o|script-kh-bare,3
-word-995-996-9a8,কখন,kokhon,,when?,Questions,,188,script-n-bare|script-k-bare|script-kh-bare,3
-word-996-9ac-9b0,খবর,khobor,khabor,news,Things,,189,script-r-bare|script-b-bare|script-kh-bare,3
-word-996-9be-9ac-9be-9b0,খাবার,khabar,,food,Food,,190,script-sign-aa|script-r-bare|script-b-bare|script-kh-bare,3
-word-996-9be-9b0-9be-9aa,খারাপ,kharap,,bad,Descriptions,,191,script-sign-aa|script-r-bare|script-p-bare|script-kh-bare,3
-word-9a4-996-9a8,তখন,tokhon,,then (at that time),Time,,192,script-n-bare|script-t-bare|script-kh-bare,3
-word-9a6-9c1-983-996-9bf-9a4,দুঃখিত,dukkhito,dukhito,sorry,Conversation,,193,script-sign-i|script-sign-u|script-t-bare|script-d-bare|script-kh-bare,3
-word-9b8-9c7-996-9be-9a8-9c7,সেখানে,shekhane,sekhane,there (where mentioned),Places,,194,script-sign-aa|script-sign-e|script-n-bare|script-s-bare|script-kh-bare,3
-word-98f-996-9a8-993,এখনও,ekhono,,still or yet,Time,,195,script-vowel-e|script-n-bare|script-vowel-o|script-kh-bare,4
-word-995-996-9a8-993,কখনও,kokhono,,ever or sometimes,Time,,196,script-n-bare|script-k-bare|script-vowel-o|script-kh-bare,4
-word-99b-9af-9bc,ছয়,chhoy,choy|chhôy,six,Numbers,,201,script-chh-bare|script-y-bare,2
-word-9a8-9af-9bc,নয়,noy,nôy,nine,Numbers,,202,script-n-bare|script-y-bare,2
-word-9ae-9c7-9af-9bc-9c7,মেয়ে,meye,me'e,girl or daughter,People,,203,script-sign-e|script-m-bare|script-y-bare,2
-word-996-9be-993-9af-9bc-9be,খাওয়া,khaowa,khawa,to eat,Actions,,204,script-sign-aa|script-vowel-o|script-kh-bare|script-y-bare,3
-word-9a6-9c7-993-9af-9bc-9be,দেওয়া,deowa,dewa,to give,Actions,,205,script-sign-aa|script-sign-e|script-d-bare|script-vowel-o|script-y-bare,3
-word-9a8-9c7-993-9af-9bc-9be,নেওয়া,neowa,newa,to take,Actions,,206,script-sign-aa|script-sign-e|script-n-bare|script-vowel-o|script-y-bare,3
-word-9aa-9be-993-9af-9bc-9be,পাওয়া,paowa,pawa,to get,Actions,,207,script-sign-aa|script-p-bare|script-vowel-o|script-y-bare,3
-word-9b8-9ae-9af-9bc,সময়,shomoy,somoy|samay,time,Time,,208,script-m-bare|script-s-bare|script-y-bare,3
-word-9b8-9ac-9b8-9ae-9af-9bc,সবসময়,shobshomoy,sobsomoy,always,Time,,209,script-b-bare|script-m-bare|script-s-bare|script-y-bare,4
-word-986-99c,আজ,aj,aaj,today,Time,,212,script-vowel-aa|script-j-bare,2
-word-995-9be-99c,কাজ,kaj,kaaj,work,Actions,,213,script-sign-aa|script-k-bare|script-j-bare,2
-word-99c-9b2,জল,jol,jal,water,Food,tea|milk|oil,214,script-l-bare|script-j-bare,2
-word-99c-9be-9a8-9be,জানা,jana,,to know,Actions,,215,script-sign-aa|script-n-bare|script-j-bare,2
-word-99c-9be-9a8-9bf,জানি,jani,,I know,Actions,,216,script-sign-aa|script-n-bare|script-sign-i|script-j-bare,2
-word-99c-9be-9ae-9be,জামা,jama,jaama,shirt or top,Things,,217,script-sign-aa|script-m-bare|script-j-bare,2
-word-99c-9c1-9a4-9cb,জুতো,juto,,shoes,Things,,218,script-sign-u|script-t-bare|script-sign-o|script-j-bare,2
-word-9a8-9bf-99c-9c7,নিজে,nije,nize,oneself,People,,219,script-sign-e|script-n-bare|script-sign-i|script-j-bare,2
-word-9b8-9cb-99c-9be,সোজা,shoja,soja,straight,Places,,220,script-sign-aa|script-s-bare|script-sign-o|script-j-bare,2
-word-987-982-9b0-9c7-99c-9bf,ইংরেজি,ingreji,ingrezi,English,Conversation,,221,script-sign-e|script-r-bare|script-vowel-i|script-sign-i|script-j-bare,3
-word-995-9b2-9c7-99c,কলেজ,kolej,college,college,Places,,222,script-sign-e|script-k-bare|script-l-bare|script-j-bare,3
-word-99c-9be-9a8-9b2-9be,জানলা,janla,janala,window,Places,,223,script-sign-aa|script-n-bare|script-l-bare|script-j-bare,3
-word-99c-9bf-9a8-9bf-9b8,জিনিস,jinish,jinis,thing,Things,,224,script-n-bare|script-sign-i|script-s-bare|script-j-bare,3
-word-9a6-9b0-99c-9be,দরজা,dorja,daraja,door,Places,,225,script-sign-aa|script-r-bare|script-d-bare|script-j-bare,3
-word-9a8-9bf-99c-9c7-9b0,নিজের,nijer,,one’s own,People,,226,script-sign-e|script-r-bare|script-n-bare|script-sign-i|script-j-bare,3
-word-9aa-9c7-981-9af-9bc-9be-99c,পেঁয়াজ,peyaj,pe(n)yaj|pẽyaj,onion,Food,,227,script-sign-aa|script-sign-e|script-p-bare|script-y-bare|script-j-bare,3
-word-9ac-9be-99c-9be-9b0,বাজার,bajar,bazar,market,Places,,228,script-sign-aa|script-r-bare|script-b-bare|script-j-bare,3
-word-9b8-9ac-99c-9bf,সবজি,shobji,sobji,vegetables,Food,,229,script-sign-i|script-b-bare|script-s-bare|script-j-bare,3
-word-9b8-9ac-9c1-99c,সবুজ,shobuj,sobuj|sabuj,green,Colours,,230,script-b-bare|script-sign-u|script-s-bare|script-j-bare,3
-word-99a-9be,চা,cha,chaa,tea,Food,,233,script-sign-aa|script-ch-bare,1
-word-99a-9b2-9be,চলা,chola,,to move or proceed,Actions,,234,script-sign-aa|script-l-bare|script-ch-bare,2
-word-99a-9be-987,চাই,chai,,I want,Actions,,235,script-sign-aa|script-vowel-i|script-ch-bare,2
-word-99a-9be-9ac-9bf,চাবি,chabi,chavi,key,Things,,236,script-sign-aa|script-sign-i|script-b-bare|script-ch-bare,2
-word-99a-9be-9b0,চার,char,,four,Numbers,,237,script-sign-aa|script-r-bare|script-ch-bare,2
-word-99a-9be-9b2,চাল,chal,,uncooked rice,Food,,238,script-sign-aa|script-l-bare|script-ch-bare,2
-word-99a-9bf-9a8-9bf,চিনি,chini,,sugar,Food,,239,script-n-bare|script-sign-i|script-ch-bare,2
-word-99a-9c1-9b2,চুল,chul,,hair,Body,,240,script-l-bare|script-sign-u|script-ch-bare,2
-word-99a-9cb-996,চোখ,chokh,,eye,Body,,241,script-sign-o|script-kh-bare|script-ch-bare,2
-word-9a8-9bf-99a-9c7,নিচে,niche,nichhe,below,Places,,242,script-sign-e|script-n-bare|script-sign-i|script-ch-bare,2
-word-9aa-9be-981-99a,পাঁচ,panch,panch|pach|pa(n)ch|pãch,five,Numbers,,243,script-sign-aa|script-p-bare|script-ch-bare,2
-word-9ac-9be-99a-9cd-99a-9be,বাচ্চা,bachcha,baccha,child,People,,244,script-sign-aa|script-b-bare|script-ch-bare,2
-word-9ac-9c7-99a-9be,বেচা,becha,,to sell,Actions,,245,script-sign-aa|script-sign-e|script-b-bare|script-ch-bare,2
-word-986-99a-9cd-99b-9be,আচ্ছা,achchha,accha|achha,okay,Conversation,,246,script-vowel-aa|script-sign-aa|script-chh-bare|script-ch-bare,3
-word-99a-9c7-9af-9bc-9be-9b0,চেয়ার,cheyar,chair,chair,Things,,247,script-sign-aa|script-sign-e|script-r-bare|script-y-bare|script-ch-bare,3
-word-9af-9c7,যে,je,ze,that (connecting clauses),Connectors,,253,script-sign-e|script-ja-bare,1
-word-9af-9a6-9bf,যদি,jodi,,if,Connectors,,254,script-sign-i|script-d-bare|script-ja-bare,2
-word-9af-9be-993,যাও,jao,,go (familiar),Actions,,255,script-sign-aa|script-vowel-o|script-ja-bare,2
-word-9af-9be-9ac,যাব,jabo,,I will go,Actions,,256,script-sign-aa|script-b-bare|script-ja-bare,2
-word-99c-9a8-9cd-9af,জন্য,jonno,janyo,for (someone or something),Connectors,,257,script-n-bare|script-j-bare|script-ja-bare,3
-word-9af-996-9a8,যখন,jokhon,,when (connecting clauses),Connectors,,258,script-n-bare|script-kh-bare|script-ja-bare,3
-word-9af-9be-993-9af-9bc-9be,যাওয়া,jaowa,jawa,to go,Actions,,259,script-sign-aa|script-vowel-o|script-y-bare|script-ja-bare,3
-word-9b8-9a4-9cd-9af-9bf,সত্যি,shotti,sotti|sotyi,really or true,Descriptions,,260,script-sign-i|script-t-bare|script-s-bare|script-ja-bare,3
-word-9b8-9ae-9b8-9cd-9af-9be,সমস্যা,shomossha,somosya|samashya,problem,Actions,,261,script-sign-aa|script-m-bare|script-s-bare|script-ja-bare,3
-word-9ac-9cd-9af-9b8-9cd-9a4,ব্যস্ত,byasto,baesto,busy,Descriptions,,262,script-b-bare|script-t-bare|script-s-bare|script-ja-bare,4
-word-9aa-9b0-9cd-9af-9a8-9cd-9a4,পর্যন্ত,porjonto,parjanto,until or up to,Connectors,,263,script-r-bare|script-n-bare|script-t-bare|script-p-bare|script-ja-bare,5
-word-986-997-9c7,আগে,age,aage,before,Time,,270,script-vowel-aa|script-sign-e|script-g-bare,2
-word-997-9be-99b,গাছ,gachh,gach,tree,Nature,,271,script-sign-aa|script-chh-bare|script-g-bare,2
-word-995-9be-997-99c,কাগজ,kagoj,kagaz,paper,Things,,272,script-sign-aa|script-k-bare|script-j-bare|script-g-bare,3
-word-997-9b0-9ae,গরম,gorom,garam,hot,Descriptions,,273,script-r-bare|script-m-bare|script-g-bare,3
-word-997-9cd-9b0-9be-9ae,গ্রাম,gram,graam,village,Places,,274,script-sign-aa|script-r-bare|script-m-bare|script-g-bare,3
-word-9ac-9cd-9af-9be-997,ব্যাগ,byag,bag,bag,Things,,275,script-sign-aa|script-b-bare|script-ja-bare|script-g-bare,3
-word-9b9-9ac-9c7,হবে,hobe,,will be,Actions,,279,script-sign-e|script-b-bare|script-h-bare,2
-word-9b9-9af-9bc,হয়,hoy,hôy,happens or is,Actions,,280,script-y-bare|script-h-bare,2
-word-9b9-9af-9bc-9c7,হয়ে,hoye,hoe,having become,Actions,,281,script-sign-e|script-y-bare|script-h-bare,2
-word-9b9-9be-981-99f-9be,হাঁটা,hata,hanta,to walk,Actions,,282,script-sign-aa|script-tt-bare|script-h-bare,2
-word-9b9-9be-9a4,হাত,hat,haat,hand,Body,,283,script-sign-aa|script-t-bare|script-h-bare,2
-word-9b9-9cd-9af-9be-981,হ্যাঁ,hya,hae|hyan,yes,Conversation,,284,script-sign-aa|script-ja-bare|script-h-bare,2
-word-9a4-9be-9b9-9b2-9c7,তাহলে,tahole,tahale,then (in that case),Connectors,,285,script-sign-aa|script-sign-e|script-l-bare|script-t-bare|script-h-bare,3
-word-9b8-9b9-99c,সহজ,shohoj,sohoj|sahaj,easy,Descriptions,,286,script-s-bare|script-j-bare|script-h-bare,3
-word-9b8-9be-9b9-9be-9af-9cd-9af,সাহায্য,shahajjo,sahajjo|sahajya,help,Actions,,287,script-sign-aa|script-s-bare|script-ja-bare|script-h-bare,3
-word-9b9-993-9af-9bc-9be,হওয়া,howa,hoa,to be or become,Actions,,288,script-sign-aa|script-vowel-o|script-y-bare|script-h-bare,3
-word-9b9-9af-9bc-9a4-9cb,হয়তো,hoyto,hoito,maybe,Conversation,,289,script-t-bare|script-sign-o|script-y-bare|script-h-bare,3
-word-9b9-9b2-9c1-9a6,হলুদ,holud,halud,yellow,Colours,,290,script-l-bare|script-sign-u|script-d-bare|script-h-bare,3
-word-9b8-9aa-9cd-9a4-9be-9b9,সপ্তাহ,shoptaho,soptaho,week,Time,,291,script-sign-aa|script-t-bare|script-s-bare|script-p-bare|script-h-bare,4
-word-9b9-9be-9b8-9aa-9be-9a4-9be-9b2,হাসপাতাল,hashpatal,haspatal,hospital,Places,,292,script-sign-aa|script-l-bare|script-t-bare|script-s-bare|script-p-bare|script-h-bare,5
-word-996-9c1-9b6-9bf,খুশি,khushi,khusi,happy,Descriptions,,299,script-sign-i|script-sign-u|script-kh-bare|script-sh-bare,2
-word-9a6-9b6,দশ,dosh,dos,ten,Numbers,,300,script-d-bare|script-sh-bare,2
-word-9a6-9c7-9b6,দেশ,desh,des,country,Places,,301,script-sign-e|script-d-bare|script-sh-bare,2
-word-9aa-9be-9b6-9c7,পাশে,pashe,pase,beside,Places,,302,script-sign-aa|script-sign-e|script-p-bare|script-sh-bare,2
-word-9ac-9c7-9b6-9bf,বেশি,beshi,besi,more,Connectors,,303,script-sign-e|script-sign-i|script-b-bare|script-sh-bare,2
-word-9b6-9c1-9b0-9c1,শুরু,shuru,suru,beginning,Actions,,304,script-r-bare|script-sign-u|script-sh-bare,2
-word-9b6-9c7-996-9be,শেখা,shekha,sekha,to learn,Actions,,305,script-sign-aa|script-sign-e|script-kh-bare|script-sh-bare,2
-word-9b6-9cb-9a8-9be,শোনা,shona,sona,to hear,Actions,,306,script-sign-aa|script-n-bare|script-sign-o|script-sh-bare,2
-word-986-995-9be-9b6,আকাশ,akash,aakash,sky,Nature,,307,script-vowel-aa|script-sign-aa|script-k-bare|script-sh-bare,3
-word-99a-9b6-9ae-9be,চশমা,choshma,chashma,glasses,Things,,308,script-sign-aa|script-m-bare|script-ch-bare|script-sh-bare,3
-word-9a8-9be-9b6-9a4-9be,নাশতা,nashta,nasta,breakfast or snack,Food,,309,script-sign-aa|script-n-bare|script-t-bare|script-sh-bare,3
-word-9b6-9b9-9b0,শহর,shohor,sohor|shahar,city,Places,,310,script-r-bare|script-h-bare|script-sh-bare,3
-word-9b6-9a8-9bf-9ac-9be-9b0,শনিবার,shonibar,sonibar,Saturday,Time,,311,script-sign-aa|script-r-bare|script-n-bare|script-sign-i|script-b-bare|script-sh-bare,4
-word-9b6-9c1-995-9cd-9b0-9ac-9be-9b0,শুক্রবার,shukrobar,sukrobar,Friday,Time,,312,script-sign-aa|script-r-bare|script-k-bare|script-b-bare|script-sign-u|script-sh-bare,4
-word-9b8-9cd-99f-9c7-9b6-9a8,স্টেশন,steshon,station,station,Places,,313,script-sign-e|script-n-bare|script-s-bare|script-tt-bare|script-sh-bare,4
-word-9a6-9c1-9a7,দুধ,dudh,,milk,Food,,317,script-sign-u|script-d-bare|script-dh-bare,2
-word-9b6-9c1-9a7-9c1,শুধু,shudhu,sudhu,only,Connectors,,318,script-sign-u|script-sh-bare|script-dh-bare,2
-word-9ac-9a8-9cd-9a7,বন্ধ,bondho,bandho,closed,Actions,,319,script-n-bare|script-b-bare|script-dh-bare,3
-word-9ac-9a8-9cd-9a7-9c1,বন্ধু,bondhu,bandhu,friend,People,,320,script-n-bare|script-b-bare|script-sign-u|script-dh-bare,3
-word-9ac-9c1-9a7-9ac-9be-9b0,বুধবার,budhbar,,Wednesday,Time,,321,script-sign-aa|script-r-bare|script-b-bare|script-sign-u|script-dh-bare,3
-word-9ae-9a7-9cd-9af-9c7,মধ্যে,moddhe,modhye,within or among,Connectors,,322,script-sign-e|script-m-bare|script-ja-bare|script-dh-bare,3
-word-9b8-9a8-9cd-9a7-9cd-9af-9be,সন্ধ্যা,shondhe,sondhe|shondhya,evening,Time,,323,script-sign-aa|script-n-bare|script-s-bare|script-ja-bare|script-dh-bare,4
-word-987-9a4-9bf-9ae-9a7-9cd-9af-9c7,ইতিমধ্যে,itimoddhe,itimodhye,already,Time,,324,script-sign-e|script-vowel-i|script-sign-i|script-m-bare|script-t-bare|script-ja-bare|script-dh-bare,5
-word-9a7-9a8-9cd-9af-9ac-9be-9a6,ধন্যবাদ,dhonnobad,dhanyabad|dhonnyobad,thank you,Conversation,,325,script-sign-aa|script-n-bare|script-b-bare|script-d-bare|script-ja-bare|script-dh-bare,5
-word-995-9a5-9be,কথা,kotha,,words or talk,Conversation,,327,script-sign-aa|script-k-bare|script-th-bare,2
-word-9a5-9be-995-9be,থাকা,thaka,,to stay,Actions,,328,script-sign-aa|script-k-bare|script-th-bare,2
-word-9a5-9c7-995-9c7,থেকে,theke,,from,Connectors,,329,script-sign-e|script-k-bare|script-th-bare,2
-word-9ae-9be-9a5-9be,মাথা,matha,,head,Body,,330,script-sign-aa|script-m-bare|script-th-bare,2
-word-9b8-9be-9a5-9c7,সাথে,shathe,sathe,with (alternate form),Connectors,,331,script-sign-aa|script-sign-e|script-s-bare|script-th-bare,2
-word-995-9cb-9a5-9be-9af-9bc,কোথায়,kothay,kothae,where?,Questions,,332,script-sign-aa|script-k-bare|script-sign-o|script-y-bare|script-th-bare,3
-word-9ae-9bf-9a5-9cd-9af-9be,মিথ্যা,mitthya,mitthe|mithya,false,Descriptions,,333,script-sign-aa|script-sign-i|script-m-bare|script-ja-bare|script-th-bare,3
-word-9aa-9cd-9b0-9a5-9ae,প্রথম,prothom,pratham,first,Numbers,,334,script-r-bare|script-m-bare|script-p-bare|script-th-bare,4
-word-9ac-9be-9a5-9b0-9c1-9ae,বাথরুম,bathrum,bathroom,bathroom,Places,,335,script-sign-aa|script-r-bare|script-b-bare|script-m-bare|script-sign-u|script-th-bare,4
-word-9b6-9c7-9b7,শেষ,shesh,sesh,last or end,Time,,347,script-sign-e|script-sh-bare|script-ss-bare,2
-word-99a-9c7-9b7-9cd-99f-9be,চেষ্টা,cheshta,chesta,attempt,Actions,,348,script-sign-aa|script-sign-e|script-tt-bare|script-ch-bare|script-ss-bare,3
-word-9ae-9be-9a8-9c1-9b7,মানুষ,manush,manus,person,People,friend|child|family,349,script-sign-aa|script-n-bare|script-m-bare|script-sign-u|script-ss-bare,3
-word-9ae-9bf-9b7-9cd-99f-9bf,মিষ্টি,mishti,misti,sweet,Descriptions,,350,script-sign-i|script-m-bare|script-tt-bare|script-ss-bare,3
-word-997-9be-9a1-9bc-9bf,গাড়ি,gari,gadi,car,Travel,,357,script-sign-aa|script-sign-i|script-g-bare|script-rr-bare,2
-word-9aa-9a1-9bc-9be,পড়া,pora,poda,to read or study,Actions,,358,script-sign-aa|script-p-bare|script-rr-bare,2
-word-9ac-9a1-9bc,বড়,boro,bodo,big,Descriptions,,359,script-b-bare|script-rr-bare,2
-word-9ac-9be-9a1-9bc-9bf,বাড়ি,bari,badi,home or house,Places,,360,script-sign-aa|script-sign-i|script-b-bare|script-rr-bare,2
-word-9a6-9be-981-9a1-9bc-9be-9a8-9cb,দাঁড়ানো,darano,danrano,to stand,Actions,,361,script-sign-aa|script-n-bare|script-d-bare|script-sign-o|script-rr-bare,3
-word-9ac-9bf-9a1-9bc-9be-9b2,বিড়াল,biral,bidal,cat,Nature,,362,script-sign-aa|script-sign-i|script-b-bare|script-l-bare|script-rr-bare,3
-word-995-9c0,কী,ki,,what?,Questions,,375,script-k-bare|script-sign-ii,1
-word-9a8-9a6-9c0,নদী,nodi,,river,Nature,,376,script-n-bare|script-d-bare|script-sign-ii,2
-word-9a8-9c0-9b2,নীল,nil,neel,blue,Colours,,377,script-n-bare|script-l-bare|script-sign-ii,2
-word-9b6-9b0-9c0-9b0,শরীর,shorir,sorir,body,Body,,378,script-r-bare|script-sh-bare|script-sign-ii,2
-word-9a6-9cd-9ac-9bf-9a4-9c0-9af-9bc,দ্বিতীয়,ditiyo,dwitiyo,second,Numbers,,379,script-sign-i|script-b-bare|script-t-bare|script-d-bare|script-y-bare|script-sign-ii,4
-word-9ad-9be-987,ভাই,bhai,,brother,People,,387,script-sign-aa|script-vowel-i|script-bh-bare,2
-word-9ad-9be-9a4,ভাত,bhat,bhaat,cooked rice,Food,,388,script-sign-aa|script-t-bare|script-bh-bare,2
-word-9ad-9be-9ac-9be,ভাবা,bhaba,,to think,Actions,,389,script-sign-aa|script-b-bare|script-bh-bare,2
-word-9ad-9be-9b2-9cb,ভালো,bhalo,valo,good,Descriptions,,390,script-sign-aa|script-l-bare|script-sign-o|script-bh-bare,2
-word-9ad-9be-9b7-9be,ভাষা,bhasha,bhasa,language,Conversation,,391,script-sign-aa|script-ss-bare|script-bh-bare,2
-word-9ad-9c1-9b2,ভুল,bhul,vul,wrong,Descriptions,,392,script-l-bare|script-sign-u|script-bh-bare,2
-word-995-9c0-9ad-9be-9ac-9c7,কীভাবে,kibhabe,kivabe,how? (asking by what method),Questions,,393,script-sign-aa|script-sign-e|script-k-bare|script-b-bare|script-sign-ii|script-bh-bare,3
-word-9ad-9bf-9a4-9b0-9c7,ভিতরে,bhitore,vitore,inside,Places,,394,script-sign-e|script-r-bare|script-sign-i|script-t-bare|script-bh-bare,3
-word-9a1-9be-9a8,ডান,dan,daan,right (direction),Places,,405,script-sign-aa|script-n-bare|script-dd-bare,2
-word-9a1-9be-9b2,ডাল,dal,daal,lentils,Food,,406,script-sign-aa|script-l-bare|script-dd-bare,2
-word-9a1-9bf-9ae,ডিম,dim,deem,egg,Food,,407,script-sign-i|script-m-bare|script-dd-bare,2
-word-998-9b0,ঘর,ghor,,room,Places,,413,script-r-bare|script-gh-bare,2
-word-9ae-9c7-998,মেঘ,megh,,cloud,Nature,,414,script-sign-e|script-m-bare|script-gh-bare,2
-word-998-9c1-9ae-9be-9a8-9cb,ঘুমানো,ghumano,,to sleep,Actions,,415,script-sign-aa|script-n-bare|script-m-bare|script-sign-u|script-sign-o|script-gh-bare,3
-word-9a6-9c0-9b0-9cd-998,দীর্ঘ,dirgho,dirgh,long,Descriptions,,416,script-r-bare|script-d-bare|script-sign-ii|script-gh-bare,3
-word-995-9be-9b0-9a3,কারণ,karon,,because or reason,Connectors,,419,script-sign-aa|script-r-bare|script-k-bare|script-nn-bare,3
-word-998-9a3-9cd-99f-9be,ঘণ্টা,ghonta,ghanta,hour,Time,,420,script-sign-aa|script-tt-bare|script-gh-bare|script-nn-bare,3
-word-9b2-9ac-9a3,লবণ,lobon,laban,salt,Food,sugar|rice|oil,421,script-b-bare|script-l-bare|script-nn-bare,3
-word-99a-9bf-9a0-9bf,চিঠি,chithi,,letter (message),Things,,425,script-sign-i|script-ch-bare|script-tth-bare,2
-word-9a0-9bf-995,ঠিক,thik,,right or correct,Descriptions,,426,script-sign-i|script-k-bare|script-tth-bare,2
-word-995-9a0-9bf-9a8,কঠিন,kothin,kathin,difficult,Descriptions,,427,script-n-bare|script-sign-i|script-k-bare|script-tth-bare,3
-word-9a0-9be-9a8-9cd-9a1-9be,ঠান্ডা,thanda,thhanda,cold,Descriptions,,428,script-sign-aa|script-n-bare|script-dd-bare|script-tth-bare,3
-word-985-9a5-9ac-9be,অথবা,othoba,athoba,or,Connectors,,433,script-sign-aa|script-b-bare|script-th-bare|script-vowel-inherent,3
-word-985-9a8-9c7-995,অনেক,onek,,a lot,Connectors,,434,script-sign-e|script-n-bare|script-k-bare|script-vowel-inherent,3
-word-985-9a8-9cd-9af,অন্য,onno,anyo,other,Connectors,,435,script-n-bare|script-ja-bare|script-vowel-inherent,3
-word-985-9aa-9c7-995-9cd-9b7-9be,অপেক্ষা,opekkha,apekkha,waiting,Actions,,436,script-sign-aa|script-sign-e|script-k-bare|script-p-bare|script-ss-bare|script-vowel-inherent,4
-word-985-9ac-9b6-9cd-9af-987,অবশ্যই,oboshshoi,oboshyoi,certainly,Conversation,,437,script-vowel-i|script-b-bare|script-ja-bare|script-sh-bare|script-vowel-inherent,5
-word-9ab-9b2,ফল,phol,fol,fruit,Food,,445,script-l-bare|script-ph-bare,2
-word-9ab-9c1-9b2,ফুল,phul,ful,flower,Nature,,446,script-l-bare|script-sign-u|script-ph-bare,2
-word-9ab-9cb-9a8,ফোন,phon,fon|phone,phone,Things,,447,script-n-bare|script-sign-o|script-ph-bare,2
-word-985-9ab-9bf-9b8,অফিস,ofis,office,office,Places,,448,script-sign-i|script-s-bare|script-vowel-inherent|script-ph-bare,3
-word-99d-9be-9b2,ঝাল,jhal,,spicy,Descriptions,,459,script-sign-aa|script-l-bare|script-jh-bare,2
-word-9ac-9cb-99d-9be,বোঝা,bojha,,to understand,Actions,,460,script-sign-aa|script-b-bare|script-sign-o|script-jh-bare,2
-word-9b8-999-9cd-997-9c7,সঙ্গে,shonge,songe,with,Connectors,,468,script-sign-e|script-s-bare|script-g-bare|script-ng-bare,3
-word-98f-995-9b8-999-9cd-997-9c7,একসঙ্গে,ekshonge,eksonge,together,Connectors,,469,script-vowel-e|script-sign-e|script-k-bare|script-s-bare|script-g-bare|script-ng-bare,5
-word-9ae-999-9cd-997-9b2-9ac-9be-9b0,মঙ্গলবার,mongolbar,mangalbar,Tuesday,Time,,470,script-sign-aa|script-r-bare|script-b-bare|script-m-bare|script-l-bare|script-g-bare|script-ng-bare,6
-word-9ac-9c3-9b7-9cd-99f-9bf,বৃষ্টি,brishti,bristi,rain,Nature,,549,script-sign-i|script-b-bare|script-tt-bare|script-ss-bare|script-sign-ri,3
-word-9b8-9c3-99c-9a8,সৃজন,shrijon,srijan|srijon,creation,Word study,,550,script-n-bare|script-s-bare|script-j-bare|script-sign-ri,3
-word-9ac-9c3-9b9-9b8-9cd-9aa-9a4-9bf-9ac-9be-9b0,বৃহস্পতিবার,brihoshpotibar,brihospotibar|brihaspatibar,Thursday,Time,,551,script-sign-aa|script-r-bare|script-sign-i|script-b-bare|script-t-bare|script-s-bare|script-p-bare|script-h-bare|script-sign-ri,6
-word-9a6-9c2-9b0-9c7,দূরে,dure,,far away,Places,,649,script-sign-e|script-r-bare|script-d-bare|script-sign-uu,2
+id,bn,roman,aliases,answer,topic,distractors,ipa,ipa_aliases,order,prerequisites,complexity
+word-986-9b0,আর,ar,aar,and or more,Connectors,but|because|from,aɾ,,6,script-vowel-aa|script-r-bare,2
+word-98f-9b0,এর,er,,of this,Connectors,,eɾ,,7,script-vowel-e|script-r-bare,2
+word-98f-9b0-9be,এরা,era,,these people,People,,eɾa,eraa,8,script-sign-aa|script-vowel-e|script-r-bare,2
+word-9a8-9be,না,na,,no,Conversation,,na,,10,script-sign-aa|script-n-bare,1
+word-9b0-9be-9a8-9cd-9a8-9be,রান্না,ranna,,cooking,Food,,ɾanna,raanna|raannaa|rannaa,11,script-sign-aa|script-r-bare|script-n-bare,2
+word-9a8-9c7-987,নেই,nei,,is absent,Actions,,nei̯,,13,script-sign-e|script-n-bare|script-vowel-i,2
+word-995-9bf,কি,ki,,yes-or-no question marker,Questions,,ki,kee,16,script-sign-i|script-k-bare,1
+word-995-9c7,কে,ke,,who?,Questions,,ke,,17,script-sign-e|script-k-bare,1
+word-98f-995,এক,ek,,one,Numbers,,æk,aek,18,script-vowel-e|script-k-bare,2
+word-995-9b0-9be,করা,kora,,to do,Actions,,kɔɾa,koraa|kôra|kôraa,19,script-sign-aa|script-r-bare|script-k-bare,2
+word-995-9b0-9c7,করে,kore,,does,Actions,,kɔɾe,kôre,20,script-sign-e|script-r-bare|script-k-bare,2
+word-995-9be-9a8,কান,kan,kaan,ear,Body,,kan,,21,script-sign-aa|script-n-bare|script-k-bare,2
+word-995-9c7-9a8,কেন,keno,kano,why?,Questions,,kæno,kaeno,22,script-sign-e|script-n-bare|script-k-bare,2
+word-995-9c7-9a8-9be,কেনা,kena,,to buy,Actions,,kena,kenaa,23,script-sign-aa|script-sign-e|script-n-bare|script-k-bare,2
+word-9a8-9be-995,নাক,nak,naak,nose,Body,,nak,,24,script-sign-aa|script-n-bare|script-k-bare,2
+word-9ac-9be-981,বাঁ,ba,bã|baan,left,Places,,bã,,26,script-sign-aa|script-b-bare,1
+word-9ac-9be-9ac-9be,বাবা,baba,,father,People,,baba,baaba|baabaa|babaa,27,script-sign-aa|script-b-bare,1
+word-98f-9ac-982,এবং,ebong,ebôŋ,and (written),Connectors,,ebɔŋ,ebông,28,script-vowel-e|script-b-bare,2
+word-9ac-987,বই,boi,,book,Things,,boi̯,,29,script-vowel-i|script-b-bare,2
+word-9b0-9ac-9bf-9ac-9be-9b0,রবিবার,robibar,rabibar,Sunday,Time,,ɾobibaɾ,robeebaar|robeebar|robibaar,30,script-sign-aa|script-r-bare|script-sign-i|script-b-bare,2
+word-986-9ac-9be-9b0,আবার,abar,aabar,again,Time,,abaɾ,aabaar|abaar,31,script-vowel-aa|script-sign-aa|script-r-bare|script-b-bare,3
+word-995-9b0-9ac,করব,korbo,korbô,I will do,Actions,,koɾbo,,32,script-r-bare|script-k-bare|script-b-bare,3
+word-9ac-9be-987-9b0-9c7,বাইরে,baire,,outside,Places,,bai̯ɾe,baaire,33,script-sign-aa|script-sign-e|script-r-bare|script-vowel-i|script-b-bare,3
+word-9ae-9be,মা,ma,maa,mother,People,,ma,,36,script-sign-aa|script-m-bare,1
+word-986-9ae,আম,am,aam,mango,Food,,am,,37,script-vowel-aa|script-m-bare,2
+word-986-9ae-9bf,আমি,ami,,I,People,,ami,aamee|aami|amee,38,script-vowel-aa|script-sign-i|script-m-bare,2
+word-995-9ae,কম,kom,,less,Connectors,,kɔm,kôm,39,script-k-bare|script-m-bare,2
+word-9a8-9be-9ae,নাম,nam,naam,name,Conversation,,nam,,40,script-sign-aa|script-n-bare|script-m-bare,2
+word-986-9ae-9b0-9be,আমরা,amra,,we,People,,amɾa,aamra|aamraa|amraa,41,script-vowel-aa|script-sign-aa|script-r-bare|script-m-bare,3
+word-986-9ae-9be-995-9c7,আমাকে,amake,,me (object),People,,amake,aamaake|aamake|amaake,42,script-vowel-aa|script-sign-aa|script-sign-e|script-k-bare|script-m-bare,3
+word-986-9ae-9be-9b0,আমার,amar,,my,People,,amaɾ,aamaar|aamar|amaar,43,script-vowel-aa|script-sign-aa|script-r-bare|script-m-bare,3
+word-98f-9ae-9a8,এমন,emon,,such,Connectors,,æmɔn,aemon|aemôn|emôn,44,script-vowel-e|script-n-bare|script-m-bare,3
+word-995-9c7-9ae-9a8,কেমন,kemon,,how? (asking about condition),Questions,,kæmɔn,kaemon|kaemôn|kaimon|kaimôn|kemôn,45,script-sign-e|script-n-bare|script-k-bare|script-m-bare,3
+word-9b2-9be-9b2,লাল,lal,,red,Colours,,lal,laal,47,script-sign-aa|script-l-bare,1
+word-995-9b2-9be,কলা,kola,,banana,Food,,kɔla,kolaa|kôla|kôlaa,48,script-sign-aa|script-k-bare|script-l-bare,2
+word-995-9be-9b2,কাল,kal,kaal,yesterday or tomorrow,Time,,kal,,49,script-sign-aa|script-k-bare|script-l-bare,2
+word-9ac-9b2-9be,বলা,bola,,to say,Actions,,bɔla,bolaa|bôla|bôlaa,50,script-sign-aa|script-b-bare|script-l-bare,2
+word-9ac-9be-982-9b2-9be,বাংলা,bangla,,Bangla,Conversation,,baŋla,baangla|baanglaa|banglaa,51,script-sign-aa|script-b-bare|script-l-bare,2
+word-995-9b2-9ae,কলম,kolom,kalam,pen,Things,,kɔlɔm,kolôm|kôlom|kôlôm,52,script-k-bare|script-m-bare|script-l-bare,3
+word-9ac-9bf-995-9c7-9b2,বিকেল,bikel,,late afternoon,Time,,bikel,beekel,53,script-sign-e|script-sign-i|script-k-bare|script-b-bare|script-l-bare,3
+word-9b2-9ae-9cd-9ac-9be,লম্বা,lomba,lamba,tall or long,Descriptions,,lɔmba,lombaa|lômba|lômbaa,54,script-sign-aa|script-b-bare|script-m-bare|script-l-bare,3
+word-995-9c7-989,কেউ,keu,,someone,People,,keu̯,,56,script-sign-e|script-k-bare|script-vowel-u,2
+word-9a8-9c1-9a8,নুন,nun,noon,salt (everyday word),Food,sugar|rice|oil,nun,,58,script-n-bare|script-sign-u,1
+word-986-9b2-9c1,আলু,alu,aloo,potato,Food,,alu,aaloo|aalu,59,script-vowel-aa|script-l-bare|script-sign-u,2
+word-995-9c1-995-9c1-9b0,কুকুর,kukur,,dog,Nature,,kukuɾ,kookoor|kookur|kukoor,60,script-r-bare|script-k-bare|script-sign-u,2
+word-98f-9a4,এত,eto,,so much,Connectors,,æt̪o,aeto,62,script-vowel-e|script-t-bare,2
+word-995-9a4,কত,koto,,how much or how many?,Questions,,kɔt̪o,kôto,63,script-k-bare|script-t-bare,2
+word-9a4-9be-987,তাই,tai,,so or therefore,Connectors,,t̪ai̯,taai,64,script-sign-aa|script-vowel-i|script-t-bare,2
+word-9a4-9be-9b0,তার,tar,taar,his or her,People,,t̪aɾ,,65,script-sign-aa|script-r-bare|script-t-bare,2
+word-9a4-9be-9b0-9be,তারা,tara,,they,People,,t̪aɾa,taara|taaraa|taraa,66,script-sign-aa|script-r-bare|script-t-bare,2
+word-9a4-9bf-9a8,তিন,tin,teen,three,Numbers,,t̪in,,67,script-n-bare|script-sign-i|script-t-bare,2
+word-9a4-9bf-9a8-9bf,তিনি,tini,,he or she (polite),People,,t̪ini,teenee|teeni|tinee,68,script-n-bare|script-sign-i|script-t-bare,2
+word-9a4-9c1-9ae-9bf,তুমি,tumi,,you (familiar),People,,t̪umi,toomee|toomi|tumee,69,script-sign-i|script-m-bare|script-sign-u|script-t-bare,2
+word-9a4-9c7-9b2,তেল,tel,,oil,Food,,t̪el,,70,script-sign-e|script-l-bare|script-t-bare,2
+word-9a8-9a4-9c1-9a8,নতুন,notun,natun,new,Descriptions,,not̪un,notoon,71,script-n-bare|script-sign-u|script-t-bare,2
+word-9b0-9be-9a4,রাত,rat,raat,night,Time,,ɾat̪,,72,script-sign-aa|script-r-bare|script-t-bare,2
+word-995-9b2-995-9be-9a4-9be,কলকাতা,kolkata,,Kolkata,Travel,,kɔlkat̪a,kolkaata|kolkaataa|kolkataa|kôlkaata|kôlkaataa|kôlkata|kôlkataa,73,script-sign-aa|script-k-bare|script-l-bare|script-t-bare,3
+word-995-9bf-9a8-9cd-9a4-9c1,কিন্তু,kintu,,but,Connectors,,kint̪u,keentoo|keentu|kintoo,74,script-n-bare|script-sign-i|script-k-bare|script-sign-u|script-t-bare,3
+word-9a6-9be-9a6-9be,দাদা,dada,,older brother,People,,d̪ad̪a,daada|daadaa|dadaa,76,script-sign-aa|script-d-bare,1
+word-9a6-9bf-9a6-9bf,দিদি,didi,,older sister,People,,d̪id̪i,deedee|deedi|didee,77,script-sign-i|script-d-bare,1
+word-9a6-9be-981-9a4,দাঁত,dant,dat|daat,tooth,Body,,d̪ãt̪,dãt,78,script-sign-aa|script-t-bare|script-d-bare,2
+word-9a6-9be-9ae,দাম,dam,daam,price,Things,,d̪am,,79,script-sign-aa|script-m-bare|script-d-bare,2
+word-9a6-9be-9ae-9bf,দামি,dami,daami,expensive,Descriptions,,d̪ami,daamee|damee,80,script-sign-aa|script-sign-i|script-m-bare|script-d-bare,2
+word-9a6-9bf-9a8,দিন,din,,day,Time,,d̪in,deen,81,script-n-bare|script-sign-i|script-d-bare,2
+word-9a6-9c1-987,দুই,dui,,two,Numbers,,d̪ui̯,dooi,82,script-vowel-i|script-sign-u|script-d-bare,2
+word-9a4-9be-9a6-9c7-9b0,তাদের,tader,,their,People,,t̪ad̪eɾ,taader,83,script-sign-aa|script-sign-e|script-r-bare|script-t-bare|script-d-bare,3
+word-9a6-9b0-995-9be-9b0,দরকার,dorkar,darkar,needed,Actions,,d̪ɔɾkaɾ,dorkaar|dôrkaar|dôrkar,84,script-sign-aa|script-r-bare|script-k-bare|script-d-bare,3
+word-986-9ae-9be-9a6-9c7-9b0,আমাদের,amader,,our,People,,amad̪eɾ,aamaader|aamader|amaader,85,script-vowel-aa|script-sign-aa|script-sign-e|script-r-bare|script-m-bare|script-d-bare,4
+word-9b8-9c7,সে,she,se,he or she,People,,ʃe,,87,script-sign-e|script-s-bare,1
+word-986-9b8-9be,আসা,asha,asa,to come,Actions,,aʃa,aasha|aashaa|ashaa,88,script-vowel-aa|script-sign-aa|script-s-bare,2
+word-9ac-9b8-9be,বসা,bosha,bosa,to sit,Actions,,bɔʃa,boshaa|bôsha|bôshaa,89,script-sign-aa|script-b-bare|script-s-bare,2
+word-9ac-9be-9b8,বাস,bash,bas|bus,bus,Travel,,baʃ,baash,90,script-sign-aa|script-b-bare|script-s-bare,2
+word-9ae-9be-982-9b8,মাংস,mangsho,mangso,meat,Food,,maŋʃo,maangsho,91,script-sign-aa|script-m-bare|script-s-bare,2
+word-9ae-9be-9b8,মাস,mash,mas,month,Time,,maʃ,maash,92,script-sign-aa|script-m-bare|script-s-bare,2
+word-9b8-9ac,সব,shob,sob,all,Connectors,,ʃɔb,shôb,93,script-b-bare|script-s-bare,2
+word-9b8-9b8-9cd-9a4-9be,সস্তা,shosta,sosta,cheap,Descriptions,,ʃɔst̪a,shostaa|shôsta|shôstaa,94,script-sign-aa|script-t-bare|script-s-bare,2
+word-9b8-9be-9a4,সাত,shat,sat,seven,Numbers,,ʃat̪,shaat,95,script-sign-aa|script-t-bare|script-s-bare,2
+word-9b8-9be-9a6-9be,সাদা,shada,sada,white,Colours,,ʃad̪a,shaada|shaadaa|shadaa,96,script-sign-aa|script-d-bare|script-s-bare,2
+word-986-9b8-9b2-9c7,আসলে,ashole,asole,actually,Connectors,,aʃole,aashole,97,script-vowel-aa|script-sign-e|script-l-bare|script-s-bare,3
+word-9b0-9be-9b8-9cd-9a4-9be,রাস্তা,rasta,,road,Places,,ɾast̪a,raasta|raastaa|rastaa,98,script-sign-aa|script-r-bare|script-t-bare|script-s-bare,3
+word-9b8-995-9be-9b2,সকাল,shokal,sokal,morning,Time,,ʃɔkal,shokaal|shôkaal|shôkal,99,script-sign-aa|script-k-bare|script-l-bare|script-s-bare,3
+word-9b8-9ac-9be-987,সবাই,shobai,sobai,everyone,People,,ʃɔbai̯,shobaai|shôbaai|shôbai,100,script-sign-aa|script-vowel-i|script-b-bare|script-s-bare,3
+word-9b8-9be-9ae-9a8-9c7,সামনে,shamne,samne,in front,Places,,ʃamne,shaamne,101,script-sign-aa|script-sign-e|script-n-bare|script-m-bare|script-s-bare,3
+word-9b8-9cd-995-9c1-9b2,স্কুল,skul,school,school,Places,,skul,skool,102,script-k-bare|script-l-bare|script-sign-u|script-s-bare,3
+word-9b8-9be-987-995-9c7-9b2,সাইকেল,saikel,cycle,bicycle,Travel,,sai̯kel,saaikel,103,script-sign-aa|script-sign-e|script-vowel-i|script-k-bare|script-l-bare|script-s-bare,4
+word-9b8-9c1-9a8-9cd-9a6-9b0,সুন্দর,shundor,sundor|sundar,beautiful,Descriptions,,ʃund̪ɔɾ,shoondor|shoondôr|shundôr,104,script-r-bare|script-n-bare|script-sign-u|script-d-bare|script-s-bare,4
+word-9a8-9ae-9b8-9cd-995-9be-9b0,নমস্কার,nomoshkar,nomoskar|namaskar,hello (greeting),Conversation,,nɔmoʃkaɾ,nomoshkaar|nômoshkaar|nômoshkar,105,script-sign-aa|script-r-bare|script-n-bare|script-k-bare|script-m-bare|script-s-bare,5
+word-986-99f,আট,at,aat,eight,Numbers,,aʈ,aaṭ|aṭ,108,script-vowel-aa|script-tt-bare,2
+word-98f-99f-9be,এটা,eta,,this one,Conversation,,æʈa,aeta|aetaa|aeṭa|aeṭaa|etaa|eṭa|eṭaa,109,script-sign-aa|script-vowel-e|script-tt-bare,2
+word-99f-995,টক,tok,,sour,Descriptions,,ʈɔk,tôk|ṭok|ṭôk,110,script-k-bare|script-tt-bare,2
+word-99f-9be-995-9be,টাকা,taka,,money,Things,,ʈaka,taaka|taakaa|takaa|ṭaaka|ṭaakaa|ṭaka|ṭakaa,111,script-sign-aa|script-k-bare|script-tt-bare,2
+word-99f-9bf-995-9bf-99f,টিকিট,tikit,ticket,ticket,Travel,,ʈikiʈ,teekeet|teekeeṭ|teekit|teekiṭ|tikeet|tikeeṭ|tikiṭ|ṭeekeet|ṭeekeeṭ|ṭeekit|ṭeekiṭ|ṭikeet|ṭikeeṭ|ṭikit|ṭikiṭ,112,script-sign-i|script-k-bare|script-tt-bare,2
+word-9b0-9c1-99f-9bf,রুটি,ruti,roti,flatbread,Food,,ɾuʈi,rootee|rooti|rooṭee|rooṭi|rutee|ruṭee|ruṭi,113,script-r-bare|script-sign-i|script-sign-u|script-tt-bare,2
+word-98f-995-99f-9be,একটা,ekta,,one (informal classifier),Numbers,,ækʈa,aekta|aektaa|aekṭa|aekṭaa|ektaa|ekṭa|ekṭaa,114,script-sign-aa|script-vowel-e|script-k-bare|script-tt-bare,3
+word-98f-995-99f-9c1,একটু,ektu,,a little,Connectors,,ækʈu,aektoo|aektu|aekṭoo|aekṭu|ektoo|ekṭoo|ekṭu,115,script-vowel-e|script-k-bare|script-sign-u|script-tt-bare,3
+word-99f-9c7-9ac-9bf-9b2,টেবিল,tebil,table,table,Things,,ʈebil,tebeel|ṭebeel|ṭebil,116,script-sign-e|script-sign-i|script-b-bare|script-l-bare|script-tt-bare,3
+word-99f-9cd-9b0-9c7-9a8,ট্রেন,tren,train,train,Travel,,ʈɾen,ṭren,117,script-sign-e|script-r-bare|script-n-bare|script-tt-bare,3
+word-9ae-9bf-9a8-9bf-99f,মিনিট,minit,minute,minute,Time,,miniʈ,meeneet|meeneeṭ|meenit|meeniṭ|mineet|mineeṭ|miniṭ,118,script-n-bare|script-sign-i|script-m-bare|script-tt-bare,3
+word-9aa-9be,পা,pa,paa,foot or leg,Body,,pa,,121,script-sign-aa|script-p-bare,1
+word-9aa-9b0-9c7,পরে,pore,,later,Time,,pɔɾe,,122,script-sign-e|script-r-bare|script-p-bare,2
+word-9aa-9be-9a8-9bf,পানি,pani,paani,water (alternate regional word),Food,tea|milk|oil,pani,paanee|panee,123,script-sign-aa|script-n-bare|script-sign-i|script-p-bare,2
+word-9aa-9be-9b0-9be,পারা,para,,to be able to,Actions,,paɾa,paara|paaraa|paraa,124,script-sign-aa|script-r-bare|script-p-bare,2
+word-9aa-9be-9b0-9bf,পারি,pari,,I can,Actions,,paɾi,paaree|paari|paree,125,script-sign-aa|script-r-bare|script-sign-i|script-p-bare,2
+word-986-9aa-9a8-9bf,আপনি,apni,,you (polite),People,,apni,aapnee|aapni|apnee,126,script-vowel-aa|script-n-bare|script-sign-i|script-p-bare,3
+word-986-9aa-9c7-9b2,আপেল,apel,apple,apple,Food,,apel,aapel,127,script-vowel-aa|script-sign-e|script-l-bare|script-p-bare,3
+word-989-9aa-9b0-9c7,উপরে,upore,opor-e,above,Places,,upoɾe,oopore,128,script-sign-e|script-r-bare|script-vowel-u|script-p-bare,3
+word-9a4-9be-9b0-9aa-9b0,তারপর,tarpor,,after that,Time,,t̪aɾpɔɾ,taarpor|taarpôr|tarpôr,129,script-sign-aa|script-r-bare|script-t-bare|script-p-bare,3
+word-9a6-9c1-9aa-9c1-9b0,দুপুর,dupur,,midday,Time,,d̪upuɾ,doopoor|doopur|dupoor,130,script-r-bare|script-sign-u|script-d-bare|script-p-bare,3
+word-9aa-9b0-9bf-9ac-9be-9b0,পরিবার,poribar,paribar,family,People,,poɾibaɾ,poreebaar|poreebar|poribaar,131,script-sign-aa|script-r-bare|script-sign-i|script-b-bare|script-p-bare,3
+word-986-9aa-9a8-9be-995-9c7,আপনাকে,apnake,,you (polite object),People,,apnake,aapnaake|aapnake|apnaake,132,script-vowel-aa|script-sign-aa|script-sign-e|script-n-bare|script-k-bare|script-p-bare,4
+word-986-9aa-9a8-9be-9b0,আপনার,apnar,,your (polite),People,,apnaɾ,aapnaar|aapnar|apnaar,133,script-vowel-aa|script-sign-aa|script-r-bare|script-n-bare|script-p-bare,4
+word-9aa-9cd-9b0-9a4-9bf-9a6-9bf-9a8,প্রতিদিন,protidin,pratidin,every day,Time,,pɾot̪id̪in,proteedeen|proteedin|protideen,134,script-r-bare|script-n-bare|script-sign-i|script-t-bare|script-d-bare|script-p-bare,5
+word-993-981-995-9c7,ওঁকে,o(n)ke,onke|õke,him or her (polite object),People,,õke,,138,script-sign-e|script-k-bare|script-vowel-o,2
+word-993-99f-9be,ওটা,ota,,that one,Conversation,,oʈa,otaa|oṭa|oṭaa,139,script-sign-aa|script-tt-bare|script-vowel-o,2
+word-993-9b0-9be,ওরা,ora,,those people,People,,oɾa,oraa,140,script-sign-aa|script-r-bare|script-vowel-o,2
+word-9a6-9be-993,দাও,dao,,give (familiar),Actions,,d̪ao̯,daao,141,script-sign-aa|script-d-bare|script-vowel-o,2
+word-9a8-9be-993,নাও,nao,,take (familiar),Actions,,nao̯,naao,142,script-sign-aa|script-n-bare|script-vowel-o,2
+word-9a4-9cb,তো,to,,adds emphasis or invites agreement,Connectors,,t̪o,,144,script-t-bare|script-sign-o,1
+word-986-9b2-9cb,আলো,alo,aalo,light,Things,,alo,,145,script-vowel-aa|script-l-bare|script-sign-o,2
+word-98f-9b8-9cb,এসো,esho,eso,come (familiar),Actions,,eʃo,,146,script-vowel-e|script-s-bare|script-sign-o,2
+word-995-9b0-9cb,করো,koro,,do it (familiar),Actions,,kɔɾo,kôro,147,script-r-bare|script-k-bare|script-sign-o,2
+word-995-9be-9b2-9cb,কালো,kalo,,black,Colours,,kalo,kaalo,148,script-sign-aa|script-k-bare|script-l-bare|script-sign-o,2
+word-995-9cb-9a8,কোন,kon,,which?,Questions,,kon,,149,script-n-bare|script-k-bare|script-sign-o,2
+word-995-9cb-9a8-9cb,কোনো,kono,,any (indefinite),Connectors,,kono,,150,script-n-bare|script-k-bare|script-sign-o,2
+word-9a8-9cb-9a8-9a4-9be,নোনতা,nonta,nonota,salty,Descriptions,,nont̪a,nontaa,151,script-sign-aa|script-n-bare|script-t-bare|script-sign-o,2
+word-9ac-9b2-9cb,বলো,bolo,,say it (familiar),Actions,,bɔlo,bôlo,152,script-b-bare|script-l-bare|script-sign-o,2
+word-9ac-9cb-9a8,বোন,bon,,sister,People,,bon,,153,script-n-bare|script-b-bare|script-sign-o,2
+word-9b0-9cb-9a6,রোদ,rod,,sunshine,Nature,,ɾod̪,,154,script-r-bare|script-d-bare|script-sign-o,2
+word-9b2-9cb-995,লোক,lok,,person or people,People,language|family|country,lok,,155,script-k-bare|script-l-bare|script-sign-o,2
+word-9a4-9cb-9ae-9be-995-9c7,তোমাকে,tomake,,you (familiar object),People,,t̪omake,tomaake,156,script-sign-aa|script-sign-e|script-k-bare|script-m-bare|script-t-bare|script-sign-o,3
+word-9a4-9cb-9ae-9be-9b0,তোমার,tomar,,your (familiar),People,,t̪omaɾ,tomaar,157,script-sign-aa|script-r-bare|script-m-bare|script-t-bare|script-sign-o,3
+word-9a6-9cb-995-9be-9a8,দোকান,dokan,,shop,Places,,d̪okan,dokaan,158,script-sign-aa|script-n-bare|script-k-bare|script-d-bare|script-sign-o,3
+word-9aa-9c1-9b0-9cb-9a8-9cb,পুরোনো,purono,,old,Descriptions,,puɾono,poorono,159,script-r-bare|script-n-bare|script-sign-u|script-p-bare|script-sign-o,3
+word-9b8-9cb-9ae-9ac-9be-9b0,সোমবার,shombar,sombar,Monday,Time,,ʃombaɾ,shombaar,160,script-sign-aa|script-r-bare|script-b-bare|script-m-bare|script-s-bare|script-sign-o,4
+word-986-99b-9c7,আছে,achhe,ache,is there or exists,Actions,,atʃʰe,aachhe,162,script-vowel-aa|script-sign-e|script-chh-bare,2
+word-995-9be-99b-9c7,কাছে,kachhe,kache,near,Places,,katʃʰe,kaachhe,163,script-sign-aa|script-sign-e|script-k-bare|script-chh-bare,2
+word-995-9bf-99b-9c1,কিছু,kichhu,kichu,some or something,Connectors,,kitʃʰu,keechhoo|keechhu|kichhoo,164,script-sign-i|script-k-bare|script-sign-u|script-chh-bare,2
+word-99b-9ac-9bf,ছবি,chhobi,chobi,picture,Things,,tʃʰobi,chhobee,165,script-sign-i|script-b-bare|script-chh-bare,2
+word-99b-9be-9a4-9be,ছাতা,chhata,chata,umbrella,Things,,tʃʰat̪a,chhaata|chhaataa|chhataa,166,script-sign-aa|script-t-bare|script-chh-bare,2
+word-99b-9bf-9b2,ছিল,chhilo,chilo,was,Actions,,tʃʰilo,chheelo,167,script-sign-i|script-l-bare|script-chh-bare,2
+word-99b-9c7-9b2-9c7,ছেলে,chhele,chele,boy or son,People,,tʃʰele,,168,script-sign-e|script-l-bare|script-chh-bare,2
+word-99b-9cb-99f,ছোট,chhoto,choto,small,Descriptions,,tʃʰoʈo,chhoṭo,169,script-tt-bare|script-sign-o|script-chh-bare,2
+word-9ae-9be-99b,মাছ,machh,mach,fish,Food,,matʃʰ,maachh,170,script-sign-aa|script-m-bare|script-chh-bare,2
+word-995-9b0-99b-9bf,করছি,korchhi,korchi,I am doing,Actions,,koɾtʃʰi,korchhee,171,script-r-bare|script-sign-i|script-k-bare|script-chh-bare,3
+word-9aa-9bf-99b-9a8-9c7,পিছনে,pichhone,pichone,behind,Places,,pitʃʰone,peechhone,172,script-sign-e|script-n-bare|script-sign-i|script-p-bare|script-chh-bare,3
+word-9ac-99b-9b0,বছর,bochhor,bochor|bachor,year,Time,,bɔtʃʰɔɾ,bochhôr|bôchhor|bôchhôr,173,script-r-bare|script-b-bare|script-chh-bare,3
+word-9aa-99b-9a8-9cd-9a6,পছন্দ,pochhondo,pochondo|pachondo,liking or preference,Actions,,pɔtʃʰɔnd̪o,pochhôndo|pôchhondo|pôchhôndo,174,script-n-bare|script-d-bare|script-p-bare|script-chh-bare,4
+word-996-9be-9a4-9be,খাতা,khata,,notebook,Things,,kʰat̪a,khaata|khaataa|khataa,177,script-sign-aa|script-t-bare|script-kh-bare,2
+word-996-9c1-9ac,খুব,khub,,very,Connectors,,kʰub,khoob,178,script-b-bare|script-sign-u|script-kh-bare,2
+word-996-9cb-9b2-9be,খোলা,khola,,to open,Actions,,kʰola,kholaa,179,script-sign-aa|script-l-bare|script-sign-o|script-kh-bare,2
+word-9a6-9c7-996-9be,দেখা,dekha,,to see,Actions,,d̪ekʰa,dekhaa,180,script-sign-aa|script-sign-e|script-d-bare|script-kh-bare,2
+word-9a6-9c7-996-9cb,দেখো,dekho,,look (familiar),Actions,,d̪ekʰo,,181,script-sign-e|script-d-bare|script-sign-o|script-kh-bare,2
+word-9aa-9be-996-9bf,পাখি,pakhi,,bird,Nature,,pakʰi,paakhee|paakhi|pakhee,182,script-sign-aa|script-sign-i|script-p-bare|script-kh-bare,2
+word-9ae-9c1-996,মুখ,mukh,,face or mouth,Body,,mukʰ,mookh,183,script-m-bare|script-sign-u|script-kh-bare,2
+word-9b2-9c7-996-9be,লেখা,lekha,,to write,Actions,,lekʰa,lekhaa,184,script-sign-aa|script-sign-e|script-l-bare|script-kh-bare,2
+word-98f-996-9a8,এখন,ekhon,,now,Time,,ækʰɔn,aekhon|aekhôn|ekhôn,185,script-vowel-e|script-n-bare|script-kh-bare,3
+word-98f-996-9be-9a8-9c7,এখানে,ekhane,,here,Places,,ækʰane,aekhaane|aekhane|ekhaane,186,script-sign-aa|script-vowel-e|script-sign-e|script-n-bare|script-kh-bare,3
+word-993-996-9be-9a8-9c7,ওখানে,okhane,,over there,Places,,okʰane,okhaane,187,script-sign-aa|script-sign-e|script-n-bare|script-vowel-o|script-kh-bare,3
+word-995-996-9a8,কখন,kokhon,,when?,Questions,,kɔkʰɔn,kokhôn|kôkhon|kôkhôn,188,script-n-bare|script-k-bare|script-kh-bare,3
+word-996-9ac-9b0,খবর,khobor,khabor,news,Things,,kʰɔbɔɾ,khobôr|khôbor|khôbôr,189,script-r-bare|script-b-bare|script-kh-bare,3
+word-996-9be-9ac-9be-9b0,খাবার,khabar,,food,Food,,kʰabaɾ,khaabaar|khaabar|khabaar,190,script-sign-aa|script-r-bare|script-b-bare|script-kh-bare,3
+word-996-9be-9b0-9be-9aa,খারাপ,kharap,,bad,Descriptions,,kʰaɾap,khaaraap|khaarap|kharaap,191,script-sign-aa|script-r-bare|script-p-bare|script-kh-bare,3
+word-9a4-996-9a8,তখন,tokhon,,then (at that time),Time,,t̪ɔkʰɔn,tokhôn|tôkhon|tôkhôn,192,script-n-bare|script-t-bare|script-kh-bare,3
+word-9a6-9c1-983-996-9bf-9a4,দুঃখিত,dukkhito,dukhito,sorry,Conversation,,d̪ukkʰit̪o,dookkheeto|dookkhito|dukkheeto,193,script-sign-i|script-sign-u|script-t-bare|script-d-bare|script-kh-bare,3
+word-9b8-9c7-996-9be-9a8-9c7,সেখানে,shekhane,sekhane,there (where mentioned),Places,,ʃekʰane,shekhaane,194,script-sign-aa|script-sign-e|script-n-bare|script-s-bare|script-kh-bare,3
+word-98f-996-9a8-993,এখনও,ekhono,,still or yet,Time,,ækʰono,aekhono,195,script-vowel-e|script-n-bare|script-vowel-o|script-kh-bare,4
+word-995-996-9a8-993,কখনও,kokhono,,ever or sometimes,Time,,kɔkʰono,kôkhono,196,script-n-bare|script-k-bare|script-vowel-o|script-kh-bare,4
+word-99b-9af-9bc,ছয়,chhoy,choy|chhôy,six,Numbers,,tʃʰɔj,,201,script-chh-bare|script-y-bare,2
+word-9a8-9af-9bc,নয়,noy,nôy,nine,Numbers,,nɔj,,202,script-n-bare|script-y-bare,2
+word-9ae-9c7-9af-9bc-9c7,মেয়ে,meye,me'e,girl or daughter,People,,meje,,203,script-sign-e|script-m-bare|script-y-bare,2
+word-996-9be-993-9af-9bc-9be,খাওয়া,khaowa,khawa,to eat,Actions,,kʰawa,khaawa|khaawaa|khawaa,204,script-sign-aa|script-vowel-o|script-kh-bare|script-y-bare,3
+word-9a6-9c7-993-9af-9bc-9be,দেওয়া,deowa,dewa,to give,Actions,,d̪ewa,dewaa,205,script-sign-aa|script-sign-e|script-d-bare|script-vowel-o|script-y-bare,3
+word-9a8-9c7-993-9af-9bc-9be,নেওয়া,neowa,newa,to take,Actions,,newa,newaa,206,script-sign-aa|script-sign-e|script-n-bare|script-vowel-o|script-y-bare,3
+word-9aa-9be-993-9af-9bc-9be,পাওয়া,paowa,pawa,to get,Actions,,pawa,paawa|paawaa|pawaa,207,script-sign-aa|script-p-bare|script-vowel-o|script-y-bare,3
+word-9b8-9ae-9af-9bc,সময়,shomoy,somoy|samay,time,Time,,ʃɔmɔj,shomôy|shômoy|shômôy,208,script-m-bare|script-s-bare|script-y-bare,3
+word-9b8-9ac-9b8-9ae-9af-9bc,সবসময়,shobshomoy,sobsomoy,always,Time,,ʃɔbʃɔmɔj,shobshomôy|shobshômoy|shobshômôy|shôbshomoy|shôbshomôy|shôbshômoy|shôbshômôy,209,script-b-bare|script-m-bare|script-s-bare|script-y-bare,4
+word-986-99c,আজ,aj,aaj,today,Time,,adʒ,,212,script-vowel-aa|script-j-bare,2
+word-995-9be-99c,কাজ,kaj,kaaj,work,Actions,,kadʒ,,213,script-sign-aa|script-k-bare|script-j-bare,2
+word-99c-9b2,জল,jol,jal,water,Food,tea|milk|oil,dʒɔl,jôl,214,script-l-bare|script-j-bare,2
+word-99c-9be-9a8-9be,জানা,jana,,to know,Actions,,dʒana,jaana|jaanaa|janaa,215,script-sign-aa|script-n-bare|script-j-bare,2
+word-99c-9be-9a8-9bf,জানি,jani,,I know,Actions,,dʒani,jaanee|jaani|janee,216,script-sign-aa|script-n-bare|script-sign-i|script-j-bare,2
+word-99c-9be-9ae-9be,জামা,jama,jaama,shirt or top,Things,,dʒama,jaamaa,217,script-sign-aa|script-m-bare|script-j-bare,2
+word-99c-9c1-9a4-9cb,জুতো,juto,,shoes,Things,,dʒut̪o,jooto,218,script-sign-u|script-t-bare|script-sign-o|script-j-bare,2
+word-9a8-9bf-99c-9c7,নিজে,nije,nize,oneself,People,,nidʒe,neeje,219,script-sign-e|script-n-bare|script-sign-i|script-j-bare,2
+word-9b8-9cb-99c-9be,সোজা,shoja,soja,straight,Places,,ʃodʒa,shojaa,220,script-sign-aa|script-s-bare|script-sign-o|script-j-bare,2
+word-987-982-9b0-9c7-99c-9bf,ইংরেজি,ingreji,ingrezi,English,Conversation,,iŋɾedʒi,eengrejee|eengreji|ingrejee,221,script-sign-e|script-r-bare|script-vowel-i|script-sign-i|script-j-bare,3
+word-995-9b2-9c7-99c,কলেজ,kolej,college,college,Places,,kɔledʒ,kôlej,222,script-sign-e|script-k-bare|script-l-bare|script-j-bare,3
+word-99c-9be-9a8-9b2-9be,জানলা,janla,janala,window,Places,,dʒanla,jaanla|jaanlaa|janlaa,223,script-sign-aa|script-n-bare|script-l-bare|script-j-bare,3
+word-99c-9bf-9a8-9bf-9b8,জিনিস,jinish,jinis,thing,Things,,dʒiniʃ,jeeneesh|jeenish|jineesh,224,script-n-bare|script-sign-i|script-s-bare|script-j-bare,3
+word-9a6-9b0-99c-9be,দরজা,dorja,daraja,door,Places,,d̪ɔɾdʒa,dorjaa|dôrja|dôrjaa,225,script-sign-aa|script-r-bare|script-d-bare|script-j-bare,3
+word-9a8-9bf-99c-9c7-9b0,নিজের,nijer,,one’s own,People,,nidʒeɾ,neejer,226,script-sign-e|script-r-bare|script-n-bare|script-sign-i|script-j-bare,3
+word-9aa-9c7-981-9af-9bc-9be-99c,পেঁয়াজ,peyaj,pe(n)yaj|pẽyaj,onion,Food,,pẽjadʒ,pẽyaaj,227,script-sign-aa|script-sign-e|script-p-bare|script-y-bare|script-j-bare,3
+word-9ac-9be-99c-9be-9b0,বাজার,bajar,bazar,market,Places,,badʒaɾ,baajaar|baajar|bajaar,228,script-sign-aa|script-r-bare|script-b-bare|script-j-bare,3
+word-9b8-9ac-99c-9bf,সবজি,shobji,sobji,vegetables,Food,,ʃɔbdʒi,shobjee|shôbjee|shôbji,229,script-sign-i|script-b-bare|script-s-bare|script-j-bare,3
+word-9b8-9ac-9c1-99c,সবুজ,shobuj,sobuj|sabuj,green,Colours,,ʃobudʒ,shobooj,230,script-b-bare|script-sign-u|script-s-bare|script-j-bare,3
+word-99a-9be,চা,cha,chaa,tea,Food,,tʃa,,233,script-sign-aa|script-ch-bare,1
+word-99a-9b2-9be,চলা,chola,,to move or proceed,Actions,,tʃɔla,cholaa|chôla|chôlaa,234,script-sign-aa|script-l-bare|script-ch-bare,2
+word-99a-9be-987,চাই,chai,,I want,Actions,,tʃai̯,chaai,235,script-sign-aa|script-vowel-i|script-ch-bare,2
+word-99a-9be-9ac-9bf,চাবি,chabi,chavi,key,Things,,tʃabi,chaabee|chaabi|chabee,236,script-sign-aa|script-sign-i|script-b-bare|script-ch-bare,2
+word-99a-9be-9b0,চার,char,,four,Numbers,,tʃaɾ,chaar,237,script-sign-aa|script-r-bare|script-ch-bare,2
+word-99a-9be-9b2,চাল,chal,,uncooked rice,Food,,tʃal,chaal,238,script-sign-aa|script-l-bare|script-ch-bare,2
+word-99a-9bf-9a8-9bf,চিনি,chini,,sugar,Food,,tʃini,cheenee|cheeni|chinee,239,script-n-bare|script-sign-i|script-ch-bare,2
+word-99a-9c1-9b2,চুল,chul,,hair,Body,,tʃul,chool,240,script-l-bare|script-sign-u|script-ch-bare,2
+word-99a-9cb-996,চোখ,chokh,,eye,Body,,tʃokʰ,,241,script-sign-o|script-kh-bare|script-ch-bare,2
+word-9a8-9bf-99a-9c7,নিচে,niche,nichhe,below,Places,,nitʃe,neeche,242,script-sign-e|script-n-bare|script-sign-i|script-ch-bare,2
+word-9aa-9be-981-99a,পাঁচ,panch,panch|pach|pa(n)ch|pãch,five,Numbers,,pãtʃ,,243,script-sign-aa|script-p-bare|script-ch-bare,2
+word-9ac-9be-99a-9cd-99a-9be,বাচ্চা,bachcha,baccha,child,People,,batʃtʃa,baachcha|baachchaa|bachchaa,244,script-sign-aa|script-b-bare|script-ch-bare,2
+word-9ac-9c7-99a-9be,বেচা,becha,,to sell,Actions,,betʃa,bechaa,245,script-sign-aa|script-sign-e|script-b-bare|script-ch-bare,2
+word-986-99a-9cd-99b-9be,আচ্ছা,achchha,accha|achha,okay,Conversation,,atʃtʃʰa,aachchha|aachchhaa|achchhaa,246,script-vowel-aa|script-sign-aa|script-chh-bare|script-ch-bare,3
+word-99a-9c7-9af-9bc-9be-9b0,চেয়ার,cheyar,chair,chair,Things,,tʃejaɾ,cheyaar,247,script-sign-aa|script-sign-e|script-r-bare|script-y-bare|script-ch-bare,3
+word-9af-9c7,যে,je,ze,that (connecting clauses),Connectors,,dʒe,,253,script-sign-e|script-ja-bare,1
+word-9af-9a6-9bf,যদি,jodi,,if,Connectors,,dʒod̪i,jodee,254,script-sign-i|script-d-bare|script-ja-bare,2
+word-9af-9be-993,যাও,jao,,go (familiar),Actions,,dʒao̯,jaao,255,script-sign-aa|script-vowel-o|script-ja-bare,2
+word-9af-9be-9ac,যাব,jabo,,I will go,Actions,,dʒabo,jaabo,256,script-sign-aa|script-b-bare|script-ja-bare,2
+word-99c-9a8-9cd-9af,জন্য,jonno,janyo,for (someone or something),Connectors,,dʒɔnno,jônno,257,script-n-bare|script-j-bare|script-ja-bare,3
+word-9af-996-9a8,যখন,jokhon,,when (connecting clauses),Connectors,,dʒɔkʰɔn,jokhôn|jôkhon|jôkhôn,258,script-n-bare|script-kh-bare|script-ja-bare,3
+word-9af-9be-993-9af-9bc-9be,যাওয়া,jaowa,jawa,to go,Actions,,dʒawa,jaawa|jaawaa|jawaa,259,script-sign-aa|script-vowel-o|script-y-bare|script-ja-bare,3
+word-9b8-9a4-9cd-9af-9bf,সত্যি,shotti,sotti|sotyi,really or true,Descriptions,,ʃot̪t̪i,shottee,260,script-sign-i|script-t-bare|script-s-bare|script-ja-bare,3
+word-9b8-9ae-9b8-9cd-9af-9be,সমস্যা,shomossha,somosya|samashya,problem,Actions,,ʃɔmɔʃʃa,shomoshsha|shomoshshaa|shomôshsha|shomôshshaa|shômoshsha|shômoshshaa|shômôshsha|shômôshshaa,261,script-sign-aa|script-m-bare|script-s-bare|script-ja-bare,3
+word-9ac-9cd-9af-9b8-9cd-9a4,ব্যস্ত,byasto,baesto,busy,Descriptions,,bæst̪o,besto,262,script-b-bare|script-t-bare|script-s-bare|script-ja-bare,4
+word-9aa-9b0-9cd-9af-9a8-9cd-9a4,পর্যন্ত,porjonto,parjanto,until or up to,Connectors,,pɔɾdʒont̪o,pôrjonto,263,script-r-bare|script-n-bare|script-t-bare|script-p-bare|script-ja-bare,5
+word-986-997-9c7,আগে,age,aage,before,Time,,aɡe,,270,script-vowel-aa|script-sign-e|script-g-bare,2
+word-997-9be-99b,গাছ,gachh,gach,tree,Nature,,ɡatʃʰ,gaachh,271,script-sign-aa|script-chh-bare|script-g-bare,2
+word-995-9be-997-99c,কাগজ,kagoj,kagaz,paper,Things,,kaɡɔdʒ,kaagoj|kaagôj|kagôj,272,script-sign-aa|script-k-bare|script-j-bare|script-g-bare,3
+word-997-9b0-9ae,গরম,gorom,garam,hot,Descriptions,,ɡɔɾɔm,gorôm|gôrom|gôrôm,273,script-r-bare|script-m-bare|script-g-bare,3
+word-997-9cd-9b0-9be-9ae,গ্রাম,gram,graam,village,Places,,ɡɾam,,274,script-sign-aa|script-r-bare|script-m-bare|script-g-bare,3
+word-9ac-9cd-9af-9be-997,ব্যাগ,byag,bag,bag,Things,,bæɡ,baeg|beg,275,script-sign-aa|script-b-bare|script-ja-bare|script-g-bare,3
+word-9b9-9ac-9c7,হবে,hobe,,will be,Actions,,hɔbe,hôbe,279,script-sign-e|script-b-bare|script-h-bare,2
+word-9b9-9af-9bc,হয়,hoy,hôy,happens or is,Actions,,hɔj,,280,script-y-bare|script-h-bare,2
+word-9b9-9af-9bc-9c7,হয়ে,hoye,hoe,having become,Actions,,hɔje,hôye,281,script-sign-e|script-y-bare|script-h-bare,2
+word-9b9-9be-981-99f-9be,হাঁটা,hata,hanta,to walk,Actions,,hãʈa,hãta|hãtaa|hãṭa|hãṭaa,282,script-sign-aa|script-tt-bare|script-h-bare,2
+word-9b9-9be-9a4,হাত,hat,haat,hand,Body,,hat̪,,283,script-sign-aa|script-t-bare|script-h-bare,2
+word-9b9-9cd-9af-9be-981,হ্যাঁ,hya,hae|hyan,yes,Conversation,,hæ̃,hæ̃,284,script-sign-aa|script-ja-bare|script-h-bare,2
+word-9a4-9be-9b9-9b2-9c7,তাহলে,tahole,tahale,then (in that case),Connectors,,t̪ahɔle,taahole|taahôle|tahôle,285,script-sign-aa|script-sign-e|script-l-bare|script-t-bare|script-h-bare,3
+word-9b8-9b9-99c,সহজ,shohoj,sohoj|sahaj,easy,Descriptions,,ʃɔhɔdʒ,shohôj|shôhoj|shôhôj,286,script-s-bare|script-j-bare|script-h-bare,3
+word-9b8-9be-9b9-9be-9af-9cd-9af,সাহায্য,shahajjo,sahajjo|sahajya,help,Actions,,ʃahadʒdʒo,shaahaajjo|shaahajjo|shahaajjo,287,script-sign-aa|script-s-bare|script-ja-bare|script-h-bare,3
+word-9b9-993-9af-9bc-9be,হওয়া,howa,hoa,to be or become,Actions,,hɔwa,howaa|hôwa|hôwaa,288,script-sign-aa|script-vowel-o|script-y-bare|script-h-bare,3
+word-9b9-9af-9bc-9a4-9cb,হয়তো,hoyto,hoito,maybe,Conversation,,hɔjt̪o,hôyto,289,script-t-bare|script-sign-o|script-y-bare|script-h-bare,3
+word-9b9-9b2-9c1-9a6,হলুদ,holud,halud,yellow,Colours,,holud̪,holood,290,script-l-bare|script-sign-u|script-d-bare|script-h-bare,3
+word-9b8-9aa-9cd-9a4-9be-9b9,সপ্তাহ,shoptaho,soptaho,week,Time,,ʃɔpt̪aho,shoptaaho|shôptaaho|shôptaho,291,script-sign-aa|script-t-bare|script-s-bare|script-p-bare|script-h-bare,4
+word-9b9-9be-9b8-9aa-9be-9a4-9be-9b2,হাসপাতাল,hashpatal,haspatal,hospital,Places,,haʃpat̪al,haashpaataal|haashpaatal|haashpataal|haashpatal|hashpaataal|hashpaatal|hashpataal,292,script-sign-aa|script-l-bare|script-t-bare|script-s-bare|script-p-bare|script-h-bare,5
+word-996-9c1-9b6-9bf,খুশি,khushi,khusi,happy,Descriptions,,kʰuʃi,khooshee|khooshi|khushee,299,script-sign-i|script-sign-u|script-kh-bare|script-sh-bare,2
+word-9a6-9b6,দশ,dosh,dos,ten,Numbers,,d̪ɔʃ,dôsh,300,script-d-bare|script-sh-bare,2
+word-9a6-9c7-9b6,দেশ,desh,des,country,Places,,d̪eʃ,,301,script-sign-e|script-d-bare|script-sh-bare,2
+word-9aa-9be-9b6-9c7,পাশে,pashe,pase,beside,Places,,paʃe,paashe,302,script-sign-aa|script-sign-e|script-p-bare|script-sh-bare,2
+word-9ac-9c7-9b6-9bf,বেশি,beshi,besi,more,Connectors,,beʃi,beshee,303,script-sign-e|script-sign-i|script-b-bare|script-sh-bare,2
+word-9b6-9c1-9b0-9c1,শুরু,shuru,suru,beginning,Actions,,ʃuɾu,shooroo|shooru|shuroo,304,script-r-bare|script-sign-u|script-sh-bare,2
+word-9b6-9c7-996-9be,শেখা,shekha,sekha,to learn,Actions,,ʃekʰa,shekhaa,305,script-sign-aa|script-sign-e|script-kh-bare|script-sh-bare,2
+word-9b6-9cb-9a8-9be,শোনা,shona,sona,to hear,Actions,,ʃona,shonaa,306,script-sign-aa|script-n-bare|script-sign-o|script-sh-bare,2
+word-986-995-9be-9b6,আকাশ,akash,aakash,sky,Nature,,akaʃ,aakaash|akaash,307,script-vowel-aa|script-sign-aa|script-k-bare|script-sh-bare,3
+word-99a-9b6-9ae-9be,চশমা,choshma,chashma,glasses,Things,,tʃɔʃma,choshmaa|chôshma|chôshmaa,308,script-sign-aa|script-m-bare|script-ch-bare|script-sh-bare,3
+word-9a8-9be-9b6-9a4-9be,নাশতা,nashta,nasta,breakfast or snack,Food,,naʃt̪a,naashta|naashtaa|nashtaa,309,script-sign-aa|script-n-bare|script-t-bare|script-sh-bare,3
+word-9b6-9b9-9b0,শহর,shohor,sohor|shahar,city,Places,,ʃɔhɔɾ,shohôr|shôhor|shôhôr,310,script-r-bare|script-h-bare|script-sh-bare,3
+word-9b6-9a8-9bf-9ac-9be-9b0,শনিবার,shonibar,sonibar,Saturday,Time,,ʃonibaɾ,shoneebaar|shoneebar|shonibaar,311,script-sign-aa|script-r-bare|script-n-bare|script-sign-i|script-b-bare|script-sh-bare,4
+word-9b6-9c1-995-9cd-9b0-9ac-9be-9b0,শুক্রবার,shukrobar,sukrobar,Friday,Time,,ʃukɾɔbaɾ,shookrobaar|shookrobar|shookrôbaar|shookrôbar|shukrobaar|shukrôbaar|shukrôbar,312,script-sign-aa|script-r-bare|script-k-bare|script-b-bare|script-sign-u|script-sh-bare,4
+word-9b8-9cd-99f-9c7-9b6-9a8,স্টেশন,steshon,station,station,Places,,sʈeʃɔn,steshôn|sṭeshon|sṭeshôn,313,script-sign-e|script-n-bare|script-s-bare|script-tt-bare|script-sh-bare,4
+word-9a6-9c1-9a7,দুধ,dudh,,milk,Food,,d̪ud̪ʱ,doodh,317,script-sign-u|script-d-bare|script-dh-bare,2
+word-9b6-9c1-9a7-9c1,শুধু,shudhu,sudhu,only,Connectors,,ʃud̪ʱu,shoodhoo|shoodhu|shudhoo,318,script-sign-u|script-sh-bare|script-dh-bare,2
+word-9ac-9a8-9cd-9a7,বন্ধ,bondho,bandho,closed,Actions,,bɔnd̪ʱo,bôndho,319,script-n-bare|script-b-bare|script-dh-bare,3
+word-9ac-9a8-9cd-9a7-9c1,বন্ধু,bondhu,bandhu,friend,People,,bond̪ʱu,bondhoo,320,script-n-bare|script-b-bare|script-sign-u|script-dh-bare,3
+word-9ac-9c1-9a7-9ac-9be-9b0,বুধবার,budhbar,,Wednesday,Time,,bud̪ʱbaɾ,boodhbaar|boodhbar|budhbaar,321,script-sign-aa|script-r-bare|script-b-bare|script-sign-u|script-dh-bare,3
+word-9ae-9a7-9cd-9af-9c7,মধ্যে,moddhe,modhye,within or among,Connectors,,mɔd̪d̪ʱe,môddhe,322,script-sign-e|script-m-bare|script-ja-bare|script-dh-bare,3
+word-9b8-9a8-9cd-9a7-9cd-9af-9be,সন্ধ্যা,shondhe,sondhe|shondhya,evening,Time,,ʃɔnd̪ʱe,shôndhe,323,script-sign-aa|script-n-bare|script-s-bare|script-ja-bare|script-dh-bare,4
+word-987-9a4-9bf-9ae-9a7-9cd-9af-9c7,ইতিমধ্যে,itimoddhe,itimodhye,already,Time,,it̪imɔd̪d̪ʱe,eeteemoddhe|eeteemôddhe|eetimoddhe|eetimôddhe|iteemoddhe|iteemôddhe|itimôddhe,324,script-sign-e|script-vowel-i|script-sign-i|script-m-bare|script-t-bare|script-ja-bare|script-dh-bare,5
+word-9a7-9a8-9cd-9af-9ac-9be-9a6,ধন্যবাদ,dhonnobad,dhanyabad|dhonnyobad,thank you,Conversation,,d̪ʱɔnnobad̪,dhonnobaad|dhônnobaad|dhônnobad,325,script-sign-aa|script-n-bare|script-b-bare|script-d-bare|script-ja-bare|script-dh-bare,5
+word-995-9a5-9be,কথা,kotha,,words or talk,Conversation,,kɔt̪ʰa,kothaa|kôtha|kôthaa,327,script-sign-aa|script-k-bare|script-th-bare,2
+word-9a5-9be-995-9be,থাকা,thaka,,to stay,Actions,,t̪ʰaka,thaaka|thaakaa|thakaa,328,script-sign-aa|script-k-bare|script-th-bare,2
+word-9a5-9c7-995-9c7,থেকে,theke,,from,Connectors,,t̪ʰeke,,329,script-sign-e|script-k-bare|script-th-bare,2
+word-9ae-9be-9a5-9be,মাথা,matha,,head,Body,,mat̪ʰa,maatha|maathaa|mathaa,330,script-sign-aa|script-m-bare|script-th-bare,2
+word-9b8-9be-9a5-9c7,সাথে,shathe,sathe,with (alternate form),Connectors,,ʃat̪ʰe,shaathe,331,script-sign-aa|script-sign-e|script-s-bare|script-th-bare,2
+word-995-9cb-9a5-9be-9af-9bc,কোথায়,kothay,kothae,where?,Questions,,kot̪ʰaj,kothaay,332,script-sign-aa|script-k-bare|script-sign-o|script-y-bare|script-th-bare,3
+word-9ae-9bf-9a5-9cd-9af-9be,মিথ্যা,mitthya,mitthe|mithya,false,Descriptions,,mit̪t̪ʰa,meettha|meetthaa|mittha|mitthaa,333,script-sign-aa|script-sign-i|script-m-bare|script-ja-bare|script-th-bare,3
+word-9aa-9cd-9b0-9a5-9ae,প্রথম,prothom,pratham,first,Numbers,,pɾɔt̪ʰom,prôthom,334,script-r-bare|script-m-bare|script-p-bare|script-th-bare,4
+word-9ac-9be-9a5-9b0-9c1-9ae,বাথরুম,bathrum,bathroom,bathroom,Places,,bat̪ʰɾum,baathroom|baathrum,335,script-sign-aa|script-r-bare|script-b-bare|script-m-bare|script-sign-u|script-th-bare,4
+word-9b6-9c7-9b7,শেষ,shesh,sesh,last or end,Time,,ʃeʃ,,347,script-sign-e|script-sh-bare|script-ss-bare,2
+word-99a-9c7-9b7-9cd-99f-9be,চেষ্টা,cheshta,chesta,attempt,Actions,,tʃeʃʈa,cheshtaa|cheshṭa|cheshṭaa,348,script-sign-aa|script-sign-e|script-tt-bare|script-ch-bare|script-ss-bare,3
+word-9ae-9be-9a8-9c1-9b7,মানুষ,manush,manus,person,People,friend|child|family,manuʃ,maanoosh|maanush|manoosh,349,script-sign-aa|script-n-bare|script-m-bare|script-sign-u|script-ss-bare,3
+word-9ae-9bf-9b7-9cd-99f-9bf,মিষ্টি,mishti,misti,sweet,Descriptions,,miʃʈi,meeshtee|meeshti|meeshṭee|meeshṭi|mishtee|mishṭee|mishṭi,350,script-sign-i|script-m-bare|script-tt-bare|script-ss-bare,3
+word-997-9be-9a1-9bc-9bf,গাড়ি,gari,gadi,car,Travel,,ɡaɽi,gaaree|gaari|gaaṛee|gaaṛi|garee|gaṛee|gaṛi,357,script-sign-aa|script-sign-i|script-g-bare|script-rr-bare,2
+word-9aa-9a1-9bc-9be,পড়া,pora,poda,to read or study,Actions,,pɔɽa,poraa|poṛa|poṛaa|pôra|pôraa|pôṛa|pôṛaa,358,script-sign-aa|script-p-bare|script-rr-bare,2
+word-9ac-9a1-9bc,বড়,boro,bodo,big,Descriptions,,bɔɽo,boṛo|bôro|bôṛo,359,script-b-bare|script-rr-bare,2
+word-9ac-9be-9a1-9bc-9bf,বাড়ি,bari,badi,home or house,Places,,baɽi,baaree|baari|baaṛee|baaṛi|baree|baṛee|baṛi,360,script-sign-aa|script-sign-i|script-b-bare|script-rr-bare,2
+word-9a6-9be-981-9a1-9bc-9be-9a8-9cb,দাঁড়ানো,darano,danrano,to stand,Actions,,d̪ãɽano,dãraano|dãrano|dãṛaano|dãṛano,361,script-sign-aa|script-n-bare|script-d-bare|script-sign-o|script-rr-bare,3
+word-9ac-9bf-9a1-9bc-9be-9b2,বিড়াল,biral,bidal,cat,Nature,,biɽal,beeraal|beeral|beeṛaal|beeṛal|biraal|biṛaal|biṛal,362,script-sign-aa|script-sign-i|script-b-bare|script-l-bare|script-rr-bare,3
+word-995-9c0,কী,ki,,what?,Questions,,ki,kee,375,script-k-bare|script-sign-ii,1
+word-9a8-9a6-9c0,নদী,nodi,,river,Nature,,nod̪i,nodee,376,script-n-bare|script-d-bare|script-sign-ii,2
+word-9a8-9c0-9b2,নীল,nil,neel,blue,Colours,,nil,,377,script-n-bare|script-l-bare|script-sign-ii,2
+word-9b6-9b0-9c0-9b0,শরীর,shorir,sorir,body,Body,,ʃoɾiɾ,shoreer,378,script-r-bare|script-sh-bare|script-sign-ii,2
+word-9a6-9cd-9ac-9bf-9a4-9c0-9af-9bc,দ্বিতীয়,ditiyo,dwitiyo,second,Numbers,,d̪it̪ijo,deeteeyo|deetiyo|diteeyo,379,script-sign-i|script-b-bare|script-t-bare|script-d-bare|script-y-bare|script-sign-ii,4
+word-9ad-9be-987,ভাই,bhai,,brother,People,,bʱai̯,bhaai,387,script-sign-aa|script-vowel-i|script-bh-bare,2
+word-9ad-9be-9a4,ভাত,bhat,bhaat,cooked rice,Food,,bʱat̪,,388,script-sign-aa|script-t-bare|script-bh-bare,2
+word-9ad-9be-9ac-9be,ভাবা,bhaba,,to think,Actions,,bʱaba,bhaaba|bhaabaa|bhabaa,389,script-sign-aa|script-b-bare|script-bh-bare,2
+word-9ad-9be-9b2-9cb,ভালো,bhalo,valo,good,Descriptions,,bʱalo,bhaalo,390,script-sign-aa|script-l-bare|script-sign-o|script-bh-bare,2
+word-9ad-9be-9b7-9be,ভাষা,bhasha,bhasa,language,Conversation,,bʱaʃa,bhaasha|bhaashaa|bhashaa,391,script-sign-aa|script-ss-bare|script-bh-bare,2
+word-9ad-9c1-9b2,ভুল,bhul,vul,wrong,Descriptions,,bʱul,bhool,392,script-l-bare|script-sign-u|script-bh-bare,2
+word-995-9c0-9ad-9be-9ac-9c7,কীভাবে,kibhabe,kivabe,how? (asking by what method),Questions,,kibʱabe,keebhaabe|keebhabe|kibhaabe,393,script-sign-aa|script-sign-e|script-k-bare|script-b-bare|script-sign-ii|script-bh-bare,3
+word-9ad-9bf-9a4-9b0-9c7,ভিতরে,bhitore,vitore,inside,Places,,bʱit̪ɔɾe,bheetore|bheetôre|bhitôre,394,script-sign-e|script-r-bare|script-sign-i|script-t-bare|script-bh-bare,3
+word-9a1-9be-9a8,ডান,dan,daan,right (direction),Places,,ɖan,ḍaan|ḍan,405,script-sign-aa|script-n-bare|script-dd-bare,2
+word-9a1-9be-9b2,ডাল,dal,daal,lentils,Food,,ɖal,ḍaal|ḍal,406,script-sign-aa|script-l-bare|script-dd-bare,2
+word-9a1-9bf-9ae,ডিম,dim,deem,egg,Food,,ɖim,ḍeem|ḍim,407,script-sign-i|script-m-bare|script-dd-bare,2
+word-998-9b0,ঘর,ghor,,room,Places,,ɡʱɔɾ,ghôr,413,script-r-bare|script-gh-bare,2
+word-9ae-9c7-998,মেঘ,megh,,cloud,Nature,,meɡʱ,,414,script-sign-e|script-m-bare|script-gh-bare,2
+word-998-9c1-9ae-9be-9a8-9cb,ঘুমানো,ghumano,,to sleep,Actions,,ɡʱumano,ghoomaano|ghoomano|ghumaano,415,script-sign-aa|script-n-bare|script-m-bare|script-sign-u|script-sign-o|script-gh-bare,3
+word-9a6-9c0-9b0-9cd-998,দীর্ঘ,dirgho,dirgh,long,Descriptions,,d̪iɾɡʱo,deergho,416,script-r-bare|script-d-bare|script-sign-ii|script-gh-bare,3
+word-995-9be-9b0-9a3,কারণ,karon,,because or reason,Connectors,,kaɾɔn,kaaron|kaarôn|karôn,419,script-sign-aa|script-r-bare|script-k-bare|script-nn-bare,3
+word-998-9a3-9cd-99f-9be,ঘণ্টা,ghonta,ghanta,hour,Time,,ɡʱɔnʈa,ghontaa|ghonṭa|ghonṭaa|ghônta|ghôntaa|ghônṭa|ghônṭaa,420,script-sign-aa|script-tt-bare|script-gh-bare|script-nn-bare,3
+word-9b2-9ac-9a3,লবণ,lobon,laban,salt,Food,sugar|rice|oil,lɔbɔn,lobôn|lôbon|lôbôn,421,script-b-bare|script-l-bare|script-nn-bare,3
+word-99a-9bf-9a0-9bf,চিঠি,chithi,,letter (message),Things,,tʃiʈʰi,cheethee|cheethi|cheeṭhee|cheeṭhi|chithee|chiṭhee|chiṭhi,425,script-sign-i|script-ch-bare|script-tth-bare,2
+word-9a0-9bf-995,ঠিক,thik,,right or correct,Descriptions,,ʈʰik,theek|ṭheek|ṭhik,426,script-sign-i|script-k-bare|script-tth-bare,2
+word-995-9a0-9bf-9a8,কঠিন,kothin,kathin,difficult,Descriptions,,koʈʰin,kotheen|koṭheen|koṭhin,427,script-n-bare|script-sign-i|script-k-bare|script-tth-bare,3
+word-9a0-9be-9a8-9cd-9a1-9be,ঠান্ডা,thanda,thhanda,cold,Descriptions,,ʈʰanɖa,thaanda|thaandaa|thaanḍa|thaanḍaa|thandaa|thanḍa|thanḍaa|ṭhaanda|ṭhaandaa|ṭhaanḍa|ṭhaanḍaa|ṭhanda|ṭhandaa|ṭhanḍa|ṭhanḍaa,428,script-sign-aa|script-n-bare|script-dd-bare|script-tth-bare,3
+word-985-9a5-9ac-9be,অথবা,othoba,athoba,or,Connectors,,ɔt̪ʰoba,othobaa|ôthoba|ôthobaa,433,script-sign-aa|script-b-bare|script-th-bare|script-vowel-inherent,3
+word-985-9a8-9c7-995,অনেক,onek,,a lot,Connectors,,ɔnek,ônek,434,script-sign-e|script-n-bare|script-k-bare|script-vowel-inherent,3
+word-985-9a8-9cd-9af,অন্য,onno,anyo,other,Connectors,,ɔnno,ônno,435,script-n-bare|script-ja-bare|script-vowel-inherent,3
+word-985-9aa-9c7-995-9cd-9b7-9be,অপেক্ষা,opekkha,apekkha,waiting,Actions,,ɔpekkʰa,opekkhaa|ôpekkha|ôpekkhaa,436,script-sign-aa|script-sign-e|script-k-bare|script-p-bare|script-ss-bare|script-vowel-inherent,4
+word-985-9ac-9b6-9cd-9af-987,অবশ্যই,oboshshoi,oboshyoi,certainly,Conversation,,ɔboʃʃoi̯,ôboshshoi,437,script-vowel-i|script-b-bare|script-ja-bare|script-sh-bare|script-vowel-inherent,5
+word-9ab-9b2,ফল,phol,fol,fruit,Food,,pʰɔl,phôl,445,script-l-bare|script-ph-bare,2
+word-9ab-9c1-9b2,ফুল,phul,ful,flower,Nature,,pʰul,phool,446,script-l-bare|script-sign-u|script-ph-bare,2
+word-9ab-9cb-9a8,ফোন,phon,fon|phone,phone,Things,,fon,,447,script-n-bare|script-sign-o|script-ph-bare,2
+word-985-9ab-9bf-9b8,অফিস,ofis,office,office,Places,,ofis,ofees,448,script-sign-i|script-s-bare|script-vowel-inherent|script-ph-bare,3
+word-99d-9be-9b2,ঝাল,jhal,,spicy,Descriptions,,dʒʱal,jhaal,459,script-sign-aa|script-l-bare|script-jh-bare,2
+word-9ac-9cb-99d-9be,বোঝা,bojha,,to understand,Actions,,bodʒʱa,bojhaa,460,script-sign-aa|script-b-bare|script-sign-o|script-jh-bare,2
+word-9b8-999-9cd-997-9c7,সঙ্গে,shonge,songe,with,Connectors,,ʃɔŋɡe,shongge|shôngge,468,script-sign-e|script-s-bare|script-g-bare|script-ng-bare,3
+word-98f-995-9b8-999-9cd-997-9c7,একসঙ্গে,ekshonge,eksonge,together,Connectors,,ækʃɔŋɡe,aekshongge|aekshôngge|ekshongge|ekshôngge,469,script-vowel-e|script-sign-e|script-k-bare|script-s-bare|script-g-bare|script-ng-bare,5
+word-9ae-999-9cd-997-9b2-9ac-9be-9b0,মঙ্গলবার,mongolbar,mangalbar,Tuesday,Time,,mɔŋɡolbaɾ,monggolbaar|monggolbar|mônggolbaar|mônggolbar,470,script-sign-aa|script-r-bare|script-b-bare|script-m-bare|script-l-bare|script-g-bare|script-ng-bare,6
+word-9ac-9c3-9b7-9cd-99f-9bf,বৃষ্টি,brishti,bristi,rain,Nature,,bɾiʃʈi,breeshtee|breeshti|breeshṭee|breeshṭi|brishtee|brishṭee|brishṭi,549,script-sign-i|script-b-bare|script-tt-bare|script-ss-bare|script-sign-ri,3
+word-9b8-9c3-99c-9a8,সৃজন,shrijon,srijan|srijon,creation,Word study,,ʃɾidʒɔn,shreejon|shreejôn|shrijôn,550,script-n-bare|script-s-bare|script-j-bare|script-sign-ri,3
+word-9ac-9c3-9b9-9b8-9cd-9aa-9a4-9bf-9ac-9be-9b0,বৃহস্পতিবার,brihoshpotibar,brihospotibar|brihaspatibar,Thursday,Time,,bɾihɔʃpot̪ibaɾ,breehoshpoteebaar|breehoshpoteebar|breehoshpotibaar|breehoshpotibar|breehôshpoteebaar|breehôshpoteebar|breehôshpotibaar|breehôshpotibar|brihoshpoteebaar|brihoshpoteebar|brihoshpotibaar|brihôshpoteebaar|brihôshpoteebar|brihôshpotibaar|brihôshpotibar,551,script-sign-aa|script-r-bare|script-sign-i|script-b-bare|script-t-bare|script-s-bare|script-p-bare|script-h-bare|script-sign-ri,6
+word-9a6-9c2-9b0-9c7,দূরে,dure,,far away,Places,,d̪uɾe,doore,649,script-sign-e|script-r-bare|script-d-bare|script-sign-uu,2

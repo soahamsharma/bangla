@@ -11,6 +11,42 @@ from urllib.request import Request, urlopen
 
 PUBLIC = Path(__file__).resolve().parents[1] / "public"
 DECK_FILES = ("script", "words", "phrases")
+READING_CASES = (
+    ("word", "কেমন", ("kemon", "kaemon", "kaimon"), ("kimon", "khaimon")),
+    ("word", "আপনি", ("apni", "aapni", "aapnee"), ("apna", "aani")),
+    ("word", "কেন", ("keno", "kano"), ("kaino",)),
+    ("word", "সৃজন", ("srijan", "shrijon"), ("siron",)),
+    ("word", "জামা", ("jama", "jaamaa"), ("jamaa",)),
+    ("word", "কি", ("ki", "kee"), ("ke",)),
+    ("word", "কী", ("ki", "kee"), ("ke",)),
+    ("script", "কা", ("ka", "kaa"), ("kha", "khaa")),
+    ("script", "খা", ("kha", "khaa"), ("ka", "kaa")),
+    ("script", "তা", ("ta",), ("ṭa",)),
+    ("script", "টা", ("ta", "ṭa"), ("tha",)),
+    ("phrase", "আপনি কেমন আছেন?", ("aapni kaimon achhen", "AAPNI kaimon achen?"),
+     ("aapni kaimon", "kaimon aapni achen", "aapni kaimon ache", "aapni bhalo kaimon achen")),
+    ("phrase", "আমি ভালো আছি।", ("aami valo achhi", "ami valo achi"), ("ami achhi bhalo",)),
+    ("phrase", "ঊর্মিদি, একটু আস্তে বলবেন?", ("urmi di ektu aste bolben",), ("di urmi ektu aste bolben",)),
+)
+CHECK_READINGS = """async cases => {
+    const {loadDeck, readingMatches} = await import(new URL("./core.js", document.baseURI));
+    const deck = await loadDeck();
+    const failures = [];
+    for (const [kind, bangla, accepted, rejected] of cases) {
+        const item = deck.find(row => row.kind === kind && row.bn === bangla);
+        if (!item) {
+            failures.push(`missing ${bangla}`);
+            continue;
+        }
+        for (const value of accepted) {
+            if (!readingMatches(value, item)) failures.push(`${bangla} rejected ${value}`);
+        }
+        for (const value of rejected) {
+            if (readingMatches(value, item)) failures.push(`${bangla} accepted ${value}`);
+        }
+    }
+    return failures;
+}"""
 
 
 def verify_files(base_url):
@@ -58,6 +94,9 @@ def verify_browser(base_url, phrase_count):
             response = page.goto(base_url)
             if response is None or not response.from_service_worker:
                 raise ValueError("The offline page did not load from the service worker.")
+            failures = page.evaluate(CHECK_READINGS, READING_CASES)
+            if failures:
+                raise ValueError(f"Offline reading checks failed: {', '.join(failures)}")
             page.get_by_role("link", name="Deck", exact=True).click()
             page.get_by_role("button", name="Phrases", exact=True).click()
             expect(page.locator("#deck-count")).to_have_text(f"{phrase_count} items")
@@ -72,6 +111,7 @@ def verify_browser(base_url, phrase_count):
             expect(page.locator(".prompt-text")).to_have_text(first_script["bn"])
             page.locator("#roman").fill(first_script["roman"])
             page.get_by_role("button", name="Check reading").click()
+            expect(page.locator(".reading-ipa")).to_have_text(f"IPA /{first_script['ipa']}/")
             page.get_by_role("button", name=re.compile(re.escape(first_script["answer"]))).click()
             expect(page.get_by_role("heading", name="Both answers correct")).to_be_visible()
 
@@ -83,7 +123,7 @@ def verify_browser(base_url, phrase_count):
         finally:
             context.close()
             browser.close()
-    print("Chromium reopened offline, loaded the phrase deck, and saved a completed review.")
+    print("Chromium reopened offline, checked reading variants, and saved a completed review.")
 
 
 def main():

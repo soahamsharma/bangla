@@ -23,13 +23,16 @@ export function matches(value, accepted) {
 }
 
 export function readingMatches(value, item) {
-  if (matches(value, [item.roman, ...item.aliases])) return true;
-  if (item.kind !== "phrase") return false;
-  const typed = normalize(value).split(" ");
+  const text = normalize(value);
+  if (!text) return false;
+  const typed = text.split(" ");
   return [item.roman, ...item.aliases].some(reading => {
     const reference = normalize(reading).split(" ");
+    const ipaAliases = reference.length === item.ipaAliases?.length ? item.ipaAliases : [];
     return typed.length === reference.length && typed.every((token, i) =>
-      token === reference[i] || item.wordAliases[reference[i]]?.includes(token));
+      token === reference[i]
+      || (item.kind === "phrase" && item.wordAliases?.[reference[i]]?.includes(token))
+      || ipaAliases[i]?.includes(token));
   });
 }
 
@@ -85,10 +88,11 @@ export async function loadDeck() {
       const item = {
         ...row, kind, order: Number(row.order), complexity: Number(row.complexity), wordAliases,
         prerequisites: split(row.prerequisites),
-        aliases: split(row.aliases), accepted: split(row.accepted),
+        aliases: split(row.aliases), ipaAliases: row.ipa_aliases?.split(";").map(split),
+        accepted: split(row.accepted),
         distractors: split(row.distractors), clozeAnswers: split(row.cloze_answers),
       };
-      if (!item.id || !item.bn || !item.roman || !item.answer
+      if (!item.id || !item.bn || !item.roman || !item.ipa || !item.ipaAliases || !item.answer
           || (kind === "script" && (!item.prompt || item.distractors.length < 2))
           || (item.cloze && (!item.cloze.includes("___") || !item.clozeAnswers.length))) {
         throw new Error(`Incomplete deck item ${item.id || i + 1}.`);
