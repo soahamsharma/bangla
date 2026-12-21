@@ -13,6 +13,7 @@ const kinds = ["all", ...KINDS];
 const titles = {all: "Mixed practice", script: "Script practice", word: "Word practice", phrase: "Phrase practice"};
 const singular = {script: "Script", word: "Word", phrase: "Phrase"};
 const defaultBatchSize = {due: 15, fresh: 5};
+const lockedMessage = "Practice the required letters and vowel signs under Script or All items to unlock more.";
 const number = new Intl.NumberFormat();
 let deck;
 let store;
@@ -138,10 +139,11 @@ function renderHome() {
       <div class="chips" role="group" aria-label="Practice items">${chips(filter)}</div>
       <div class="metrics">
         <div class="metric"><span class="metric-number">${fmt(summary.due.length)}</span><span>Due for review</span></div>
-        <div class="metric"><span class="metric-number">${fmt(summary.fresh.length)}</span><span>New items available</span></div>
+        <div class="metric"><span class="metric-number">${fmt(summary.fresh.length)}</span><span>${filter === "all" ? "New items remaining" : "New items available"}</span></div>
       </div>
       ${available ? batchForm(phase, available, phase === "due" && summary.fresh.length > 0)
         : `<p class="practice-status muted">${h(subtext)}</p>`}
+      ${summary.locked ? `<p class="practice-status muted">${fmt(summary.locked)} waiting on script practice. ${h(lockedMessage)}</p>` : ""}
     </section>
     <a class="deck-link" href="#deck"><span>Browse the deck</span><span>${fmt(deck.length)} study items <span aria-hidden="true">↗</span></span></a>`;
   main.querySelector(".chips").addEventListener("click", event => {
@@ -336,7 +338,8 @@ function renderFeedback(item, exercise, review) {
 function renderFinished(completed = null) {
   clearTimeout(refreshTimer);
   session = null;
-  const fresh = completed?.phase === "fresh" ? 0 : reviewSummary(deck, store.cards, filter).fresh.length;
+  const summary = reviewSummary(deck, store.cards, filter);
+  const fresh = completed?.phase === "fresh" ? 0 : summary.fresh.length;
   const title = completed?.phase === "due" ? "Review complete" : completed ? "Session complete" : "New items";
   main.innerHTML = `<section class="panel finished"><h1 tabindex="-1">${title}</h1>
     ${completed ? `<div class="metrics">
@@ -345,6 +348,7 @@ function renderFinished(completed = null) {
     </div>` : ""}
     ${fresh ? `<p class="practice-status muted">${fmt(fresh)} ${fresh === 1 ? "new item" : "new items"} available.</p>
       ${batchForm("fresh", fresh)}` : ""}
+    ${summary.locked && !summary.fresh.length ? `<p class="practice-status muted">${h(lockedMessage)}</p>` : ""}
     <div class="actions"><button type="button" class="${fresh ? "secondary" : "primary"}" id="back">${fresh ? "Finish for now" : "Back to practice"}</button></div></section>`;
   window.scrollTo(0, 0);
   focus("h1");
