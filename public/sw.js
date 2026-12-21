@@ -1,4 +1,4 @@
-const RELEASE = "77b496a86d4e";
+const RELEASE = "6b36d81079d1";
 const CACHE_PREFIX = `bangla-practice:${self.registration.scope}:`;
 const CACHE_NAME = CACHE_PREFIX + RELEASE;
 

@@ -73,7 +73,7 @@ function split(value) {
 }
 
 export async function loadDeck() {
-  const groups = await Promise.all(KINDS.map(async (kind, offset) => {
+  const groups = await Promise.all(KINDS.map(async kind => {
     const file = {script: "script", word: "words", phrase: "phrases"}[kind];
     const response = await fetch(`./data/${file}.csv`);
     if (!response.ok) throw new Error(`Could not load ${file}.csv.`);
@@ -83,7 +83,8 @@ export async function loadDeck() {
         return [first, alternatives];
       }));
       const item = {
-        ...row, kind, order: i * KINDS.length + offset, wordAliases,
+        ...row, kind, order: Number(row.order), complexity: Number(row.complexity), wordAliases,
+        prerequisites: split(row.prerequisites),
         aliases: split(row.aliases), accepted: split(row.accepted),
         distractors: split(row.distractors), clozeAnswers: split(row.cloze_answers),
       };
@@ -92,27 +93,60 @@ export async function loadDeck() {
           || (item.cloze && (!item.cloze.includes("___") || !item.clozeAnswers.length))) {
         throw new Error(`Incomplete deck item ${item.id || i + 1}.`);
       }
+      if (!Number.isSafeInteger(item.order) || item.order < 1 || row.prerequisites === undefined
+          || (kind !== "script" && (!Number.isSafeInteger(item.complexity) || item.complexity < 1 || !item.prerequisites.length))) {
+        throw new Error(`Missing or invalid lesson order for ${item.id}. Run tools/sort_deck.py.`);
+      }
       return item;
     });
   }));
   const items = groups.flat().sort((a, b) => a.order - b.order);
-  if (new Set(items.map(item => item.id)).size !== items.length) throw new Error("Duplicate deck IDs.");
+  const byId = new Map(items.map(item => [item.id, item]));
+  if (byId.size !== items.length) throw new Error("Duplicate deck IDs.");
+  if (new Set(items.map(item => item.order)).size !== items.length) throw new Error("Duplicate lesson order.");
+  for (const item of items) {
+    if (item.prerequisites.some(id => {
+      const parent = byId.get(id);
+      return parent?.kind !== "script" || parent.order >= item.order;
+    })) throw new Error(`Invalid script prerequisites for ${item.id}. Run tools/sort_deck.py.`);
+  }
   return items;
+}
+
+function planNewItems(candidates, cards) {
+  const scripts = candidates.filter(item => item.kind === "script");
+  const positions = new Map(scripts.map((item, i) => [item.id, i + 1]));
+  const vocabulary = Array.from({length: scripts.length + 1}, () => []);
+  let locked = 0;
+  for (const item of candidates) {
+    if (item.kind === "script") continue;
+    // A new script card earlier in the batch is saved before the next card is shown.
+    const after = Math.max(...item.prerequisites.map(id => cards.has(id) ? 0 : positions.get(id) ?? Infinity));
+    if (after === Infinity) locked++;
+    else vocabulary[after].push(item);
+  }
+  for (const group of vocabulary) {
+    group.sort((a, b) => a.complexity - b.complexity
+      || Number(a.kind === "phrase") - Number(b.kind === "phrase") || a.order - b.order);
+  }
+  const fresh = [...vocabulary[0]];
+  for (const [i, script] of scripts.entries()) fresh.push(script, ...vocabulary[i + 1]);
+  return {fresh, locked};
 }
 
 export function reviewSummary(items, cards, kind, now = Date.now()) {
   const due = [];
-  const fresh = [];
+  const candidates = [];
   const later = [];
   for (const item of items) {
     if (kind !== "all" && item.kind !== kind) continue;
     const card = cards.get(item.id);
-    if (!card) fresh.push(item);
+    if (!card) candidates.push(item);
     else if (card.due <= now) due.push(item);
     else later.push(card.due);
   }
   due.sort((a, b) => cards.get(a.id).due - cards.get(b.id).due);
-  return {due, fresh, next: Math.min(...later)};
+  return {due, ...planNewItems(candidates, cards), next: Math.min(...later)};
 }
 
 export function updateCard(previous, itemId, passed, now) {
@@ -149,7 +183,7 @@ export function makeExercise(item, deck, reviews = 0) {
   const tiles = englishTiles(item.answer);
   if (item.kind === "phrase" && tiles.length >= 3) modes.push("arrange");
   if (item.cloze) modes.push("cloze");
-  const offset = Math.floor(item.order / KINDS.length);
+  const offset = item.order - 1;
   const mode = modes[(reviews + offset) % modes.length];
   if (mode === "arrange") {
     const options = shuffle(tiles);

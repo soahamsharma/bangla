@@ -17,14 +17,20 @@ def read_cards(name):
         return list(csv.DictReader(file))
 
 
+def base_letter_cards(cards):
+    return [
+        card for card in cards
+        if card["id"].startswith("script-vowel-")
+        or card["id"].endswith("-bare")
+        or card["id"] == "script-khanda-ta"
+    ]
+
+
 def main():
     decks = {name: read_cards(name) for name in FILES}
     letters = {
         normalize("NFD", card["bn"]): card["bn"]
-        for card in decks["script"]
-        if card["id"].startswith("script-vowel-")
-        or card["id"].endswith("-bare")
-        or card["id"] == "script-khanda-ta"
+        for card in base_letter_cards(decks["script"])
     }
     if not letters:
         raise ValueError("No base letters found in script.csv")

@@ -16,6 +16,10 @@ On the **Progress** tab, download a JSON backup and restore it through the file 
 
 On **Practice**, choose how many due items to review. After the batch, choose how many new items to practice or finish for now. When reviews are pending, enter `0` to go straight to the new-item choice. The initial suggestions are up to 15 reviews and five new items, and you can choose any count up to the items available for the selected deck filter.
 
+Each completed practice attempt covers a letter or vowel sign. Words and phrases unlock as soon as all their base letters and vowel signs are covered, including partway through a mixed session. If the Words or Phrases list is waiting on script practice, continue under **Script** or **All items**.
+
+After an update is published, open the app while connected, reload once, then close every tab or installed app window for the site before reopening it. Choose **Practice → All items** to use the new lesson order. Completed attempts already saved on that device count toward unlocking, and your due reviews keep their scheduled dates.
+
 ## Publish to GitHub Pages
 
 In the GitHub repository, open **Settings → Pages** and choose **GitHub Actions** as the source. In **Actions**, run **Publish Bangla Practice** on the default branch. The workflow publishes `public/` and displays the site URL in the deployment result. Subsequent pushes to the default branch with site changes publish automatically. [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
@@ -46,7 +50,13 @@ All three UTF-8 CSVs live in `public/data/`. Keep existing IDs stable, and prefi
 
 Edit `tools/make_script.py` and run it to regenerate the script CSV. The consonant table covers the regular modern Bangla vowel matrix for study. Rare combinations may lack everyday example words. The conjunct list is a teaching selection. The vocabulary deck uses a frequency-informed teaching order and adds practical topic vocabulary. It has yet to receive independent language review.
 
-After editing any file served by the service worker, run:
+After editing the CSVs, regenerate their lesson order. The sorter measures how often script letters, signs, and forms appear in the word and phrase prompts. It places each word and phrase immediately after the last script card it needs, and starts with the simplest items when several unlock together. Complexity is the number of distinct written base letters. The sorter preserves card IDs so existing review progress still applies.
+
+```sh
+python3 tools/sort_deck.py
+```
+
+After editing any file served by the service worker, update the cache revision.
 
 ```sh
 python3 tools/version_release.py

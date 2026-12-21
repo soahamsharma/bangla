@@ -41,6 +41,9 @@ def verify_files(base_url):
 def verify_browser(base_url, phrase_count):
     from playwright.sync_api import expect, sync_playwright
 
+    with (PUBLIC / "data" / "script.csv").open(encoding="utf-8", newline="") as file:
+        first_script = next(csv.DictReader(file))
+
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch()
         context = browser.new_context(**playwright.devices["Pixel 7"])
@@ -60,11 +63,16 @@ def verify_browser(base_url, phrase_count):
             expect(page.locator("#deck-count")).to_have_text(f"{phrase_count} items")
 
             page.get_by_role("link", name="Practice", exact=True).click()
+            page.get_by_role("button", name="Words", exact=True).click()
+            expect(page.get_by_text(re.compile("waiting on script practice"))).to_be_visible()
+            expect(page.get_by_role("button", name="Practice new items")).to_have_count(0)
+            page.get_by_role("button", name="All items", exact=True).click()
             page.locator("#item-count").fill("1")
             page.get_by_role("button", name="Practice new items").click()
-            page.locator("#roman").fill("o")
+            expect(page.locator(".prompt-text")).to_have_text(first_script["bn"])
+            page.locator("#roman").fill(first_script["roman"])
             page.get_by_role("button", name="Check reading").click()
-            page.get_by_role("button", name=re.compile("অ · inherent vowel")).click()
+            page.get_by_role("button", name=re.compile(re.escape(first_script["answer"]))).click()
             expect(page.get_by_role("heading", name="Both answers correct")).to_be_visible()
 
             page.close()
